@@ -27,7 +27,7 @@ Where the numbers come from: YouTube view counts we read on December 14, 2026 fo
 
 ## Use it
 
-**One click, no setup.** Three of the formats are templates in the Flowith community: [Map facts](https://flowith.io/community/map-facts-one-place-one-short?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=map-facts), [Pip asks why](https://flowith.io/community/pip-asks-why-a-3d-short?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=3d-story) and [Ball escape](https://flowith.io/community/can-it-escape-100-rings?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=ball-escape). Type one line and get the film. In the ball escape template only the title changes.
+**One click, no setup.** Three of the formats are templates in the Flowith community: [Map facts](https://flowith.io/community/map-facts-one-place-one-short?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=map-facts), [Pip asks why](https://flowith.io/community/pip-asks-why-a-3d-short?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=3d-story) and [Ball escape](https://flowith.io/community/can-it-escape-100-rings?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=ball-escape). Type one line or paste a whole script, and get the film. The map and Pip templates are narrated with Seed Audio 1.5 on Flowith, paid in credits. In the ball escape template only the title changes.
 
 **With your agent.** Works with Claude Code, Codex and other agents that read skills.
 
@@ -66,7 +66,8 @@ These are live Flowith quotes from December 15, 2026. 1 credit is $0.001. Your a
 
 ## Good to know
 
-- New topics in `map-facts` and `3d-story` use the online Edge speech service through `edge-tts`. Our sample films use Seed Audio 1.5, so they sound better. Check the service's terms before commercial use, or bring your own voice track.
+- New topics in `map-facts` and `3d-story` are narrated with the online Edge speech service through `edge-tts` by default. Check its terms before commercial use. For the better voice in our samples, run `make.py --plan`, or `--validate` in `3d-story`, generate `voice.txt` with Seed Audio 1.5, and pass the recording with `--take voice.mp3`. Captions are timed to whatever recording you give it. A 41-second Flowith voice-over cost us 160 credits.
+- `map-facts` films with a moving camera over a 3D globe. Set `move`, `zoom`, `pitch` and `heading` per scene to direct it: see [its guide](skills/map-facts/SKILL.md#direct-the-camera). The map sample above was made before this camera and looks flatter than what you will get now.
 - The skills ask the agent to research and cite every fact. Check them yourself before you post.
 - To rebuild our films from the original takes, run `python3 get_media.py history-story` (or `fruit-drama`, `3d-story`) first.
 - Label AI-generated videos where the platform asks for it. Keep your characters original.

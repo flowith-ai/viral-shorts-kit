@@ -7,7 +7,7 @@ description: Make a 45–60 second portrait Blender story from an everyday “wh
 
 Start with one question. Answer it in its language (English or Mandarin) unless another cut was requested. Run the commands below from this folder. To install the skill, copy this whole folder with the name `pip-3d-story`. Its assets are relative to the scripts; keep the folder intact.
 
-**Tools:** Blender 5.3 with Cycles, FFmpeg/ffprobe with libx264 and ebur128, Python 3.11+ with NumPy. For new narration install `python3 -m pip install -r assets/requirements.txt`. Use a virtual environment if needed. The window film includes both studio performances; its remake runs offline. New lines use the online Edge speech service and send it only the spoken text. No paid video or image model is needed.
+**Tools:** Blender 5.3 with Cycles, FFmpeg/ffprobe with libx264 and ebur128, Python 3.11+ with NumPy. For new narration install `python3 -m pip install -r assets/requirements.txt`. Use a virtual environment if needed. The window film includes both studio performances; its remake runs offline. New lines use the online Edge speech service and send it only the spoken text. For a better voice, add `--validate` to get `out/voice.txt`, make that voice-over on Flowith (Seed Audio 1.5), and render with `--take voice.mp3`. No paid video or image model is needed.
 
 ## Make a film
 

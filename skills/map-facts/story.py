@@ -124,6 +124,12 @@ def auto(key):
             f"Next time you see {name} on a flat map, try the same test. Does the shape look the way you remember it?",
         ],
     ]
+    cams = {
+        1: dict(move="top"),
+        2: dict(heading=24, pitch=40),
+        6: dict(heading=-30, pitch=44),
+        7: dict(move="pullback"),
+    }
     return dict(
         country=key,
         title=key,
@@ -136,7 +142,10 @@ def auto(key):
             east_west_km=ew,
             rule="Largest ring by planar area × cos(mean latitude); 6371 km sphere. One degree = πR/180. Longitude scaled at middle latitude. Generalized outlines, not sovereign spans.",
         ),
-        scenes=[dict(mode=m, label=l, line=v, source=[0, 1]) for m, l, v in facts],
+        scenes=[
+            dict(mode=m, label=l, line=v, source=[0, 1], **({"camera": cams[i]} if i in cams else {}))
+            for i, (m, l, v) in enumerate(facts)
+        ],
     )
 
 
@@ -168,6 +177,9 @@ def validate(j):
             assert len(s["points"]) == 2
         for x, y in s.get("points", []):
             assert -180 <= x <= 180 and -90 <= y <= 90
+        c = s.get("camera", {})
+        assert set(c) <= {"move", "zoom", "pitch", "heading"} and c.get("move", "orbit") in ("orbit", "dive", "follow", "pullback", "top")
+        assert 0.4 <= c.get("zoom", 1) <= 3 and 0 <= c.get("pitch", 30) <= 62
 
 
 async def narrate(scenes, voice, cache):
@@ -348,6 +360,7 @@ def course(pair):
                 else [center]
                 if i == 5
                 else pts,
+                **({"camera": {"pitch": 34}} if i == 7 else {}),
             )
             for i, (m, l, v) in enumerate(lines)
         ],

@@ -46,7 +46,7 @@ def check_media(path,kind):
 def download(url,out):
     u=urlsplit(url);host=u.hostname or ''
     if u.scheme!='https' or not any(host==d or host.endswith('.'+d) for d in ('flowith.net','flowith.io','r2.dev')):raise Refused('Unrecognized asset CDN; save this card to the job folder.')
-    with urllib.request.urlopen(url,timeout=70) as resp,out.open('wb') as f:
+    with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'viral-shorts-kit/1.0'}),timeout=70) as resp,out.open('wb') as f:
         if urlsplit(resp.geturl()).scheme!='https' or resp.headers.get('Content-Type','').startswith('text/html'):raise ValueError('Provider returned HTML instead of media')
         size=0
         while buf:=resp.read(1<<18):

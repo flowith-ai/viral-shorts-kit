@@ -61,7 +61,7 @@ def verify(d, q):
             raise ValueError(msg)
 
     need("error" not in d, d.get("error", "unknown issue"))
-    need(norm(d["question"]) == norm(q), "question and plan do not match")
+    need(len(q) > 240 or norm(d["question"]) == norm(q), "question and plan do not match")
     need(1 <= len(d["source_notes"]) <= 20, "add primary evidence")
     for n in d["source_notes"]:
         need(
@@ -186,18 +186,28 @@ def custom_reel(models, tmp):
     return path
 
 
-def compose(d, lan, tmp, work, width, save=False):
-    from say import speak
+def push(i, n, width, acting):
+    """Slow camera move on every shot: in on one, out on the next. Acting shots get half of it."""
+    w, h = width, width * 16 // 9
+    span = 0.06 if acting else 0.15
+    e = f"(0.5-0.5*cos(PI*min(1,on/{max(1, n - 1)})))"
+    z = f"1+{span}*{e}" if i % 2 == 0 else f"{1 + span}-{span}*{e}"
+    y = "0.40" if acting else "0.46"
+    return f"scale={w * 2}:{h * 2}:flags=lanczos,zoompan=z='{z}':x='(iw-iw/zoom)/2':y='(ih-ih/zoom)*{y}':d=1:s={w}x{h}:fps=30,"
+
+
+def compose(d, lan, tmp, work, width, save=False, take=None):
+    from say import speak, from_take
 
     spoken = [row[1 if lan == "en" else 2] for row in d["beats"]]
-    marks, subs = speak(spoken, lan, tmp)
+    marks, subs = from_take(take, spoken, lan, tmp) if take else speak(spoken, lan, tmp)
     # Calibrate once against the measured performance, preserve pitch.
     tempo = max(0.83, min(1.18, marks[-1] / 49))
     lead = 0.073
     duration = marks[-1] / tempo + lead + 0.38
     if not 45 <= duration <= 59.92:
         raise ValueError(
-            f"Measured length {marks[-1]:.1f} s. Edit dialogue to 38–68 voiced seconds. Re-run to reuse unchanged lines."
+            f"Measured length {marks[-1]:.1f} s. Edit dialogue to 38–68 voiced seconds, then make the changed voice again."
         )
     N = round(duration * 30)
     beats = [round((x / tempo + lead) * 30) for x in marks]
@@ -240,7 +250,7 @@ def compose(d, lan, tmp, work, width, save=False):
         dst = tmp / f"shot{i:02}.mp4"
         parts.append("file " + dst.name)
         num = round(b * fps) - round(a * fps)
-        vf = f"trim=start_frame={round(a * fps)}:end_frame={round(b * fps)},settb=1/90000,setpts=(PTS-STARTPTS)*{n * fps / (30 * num):.9f},fps=30:round=near,tpad=stop_mode=clone:stop_duration=1,trim=end_frame={n},scale={width}:{width * 16 // 9}:flags=lanczos,setsar=1,format=yuv420p"
+        vf = f"trim=start_frame={round(a * fps)}:end_frame={round(b * fps)},settb=1/90000,setpts=(PTS-STARTPTS)*{n * fps / (30 * num):.9f},fps=30:round=near,tpad=stop_mode=clone:stop_duration=1,trim=end_frame={n},{push(i, n, width, name in CABIN)}setsar=1,format=yuv420p"
         run(
             [
                 "ffmpeg",
@@ -312,6 +322,7 @@ def main():
     ap.add_argument("--lang", choices=["en", "zh", "both"])
     ap.add_argument("--out", type=Path, default=Path("out"))
     ap.add_argument("--plan", type=Path)
+    ap.add_argument("--take", type=Path, help="Flowith voice-over of out/voice.txt; the film is timed to it")
     ap.add_argument("--save-edit", action="store_true")
     ap.add_argument("--draft", action="store_true")
     ap.add_argument("--validate", action="store_true")
@@ -322,8 +333,8 @@ def main():
     )
     args = ap.parse_args()
     q = read(args.inputs)["question"] if args.inputs else args.question
-    if type(q) != str or not 2 <= len(q.strip()) <= 240:
-        ap.error("give one question, 2–240 characters")
+    if type(q) != str or not 2 <= len(q.strip()) <= 2000:
+        ap.error("give one question or brief, 2–2,000 characters")
     languages = args.lang or ("zh" if re.search(r"[\u4e00-\u9fff]", q) else "en")
     out = args.out.resolve()
     out.mkdir(parents=True, exist_ok=True)
@@ -333,7 +344,11 @@ def main():
     kind, d = plan_for(q, args.plan, tmp, bool(args.inputs))
     dump(d, out / "story.json")
     if args.validate:
-        print("Valid episode:", kind)
+        from voice import brief
+
+        zh = languages == "zh"
+        (out / "voice.txt").write_text(brief([b[2 if zh else 1] for b in d["beats"]], zh))
+        print("Valid episode:", kind, "| needs a voice-over of out/voice.txt" if kind != "window" else "| voice is bundled")
         return
     width = 360 if args.draft else (1080 if args.plate else 720)
     started = time.monotonic()
@@ -344,7 +359,7 @@ def main():
         if kind == "window":
             cfg = air(lang, work, args.plate or BASE / "cabin.mp4", width, save=args.save_edit)
         else:
-            cfg = compose(d, lang, job, work, width, args.save_edit)
+            cfg = compose(d, lang, job, work, width, args.save_edit, args.take)
         f = out / ("Pip-" + lang.upper() + ".mp4")
         run(
             [

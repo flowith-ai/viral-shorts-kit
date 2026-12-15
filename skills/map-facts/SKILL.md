@@ -5,9 +5,9 @@ description: Make a narrated vertical geography short from one topic. Use for ma
 
 # Map Facts · 01
 
-Take **one topic**. A country, two cities, or a geography question is enough. Keep the actual question as the brief. Use English narration by default; use a `lang: "zh"` story for a requested Mandarin remix. Never ask for coordinates, a script, a voice or a map.
+Take **one topic, or a whole brief**. A country, two cities, or a geography question is enough; a longer brief with an angle, facts, places or a script is better. Use what the user wrote. Use English narration by default; use a `lang: "zh"` story for a requested Mandarin remix. Never ask for coordinates, a script, a voice or a map when a short topic is all you get.
 
-**Run from this directory**, or use the full path to `make.py`. Use Python 3.11–3.13 on Linux, FFmpeg with libx264, ffprobe, pip and venv. First run installs missing packages in `~/.cache/map-facts/env`. New scripts go to the online Edge speech service, with word times and MP3 cached in `~/.cache/map-facts`; no key required. Existing sample audio is local. Original code is MIT; retain `LICENSE` and `SOURCES.md`. For skill discovery, copy this whole folder as `map-facts` into the host's skills directory.
+**Run from this directory**, or use the full path to `make.py`. Use Python 3.11–3.13 on Linux, FFmpeg with libx264, ffprobe, pip and venv. First run installs missing packages in `~/.cache/map-facts/env`. Without `--take`, new scripts go to the online Edge speech service, with word times and MP3 cached in `~/.cache/map-facts`; no key required. Existing sample audio is local. Original code is MIT; retain `LICENSE` and `SOURCES.md`. For skill discovery, copy this whole folder as `map-facts` into the host's skills directory.
 
 ```sh
 python3 make.py 'Chile' --out out/chile
@@ -15,7 +15,7 @@ python3 make.py 'Tokyo to San Francisco' --out out/pacific
 python3 make.py Diomede --lang both --out out/islands
 ```
 
-Each line is a complete run. `--width 1080` for final HD, `720` for the fast default on new topics, `360` for a proof. A bare name generates a shape puzzle for the largest ring in Natural Earth. Two matched cities make a spherical midpoint story. Check homonyms against `calculation.places`: the index prefers the largest namesake. `--plan` writes the atlas brief without voice or render. The Diomede branch uses the bespoke two-clock sequence and local recordings. Use `python3 check_time.py` before changing its examples.
+Each line is a complete run. `--width 1080` for final HD, `720` for the fast default on new topics, `360` for a proof. A bare name generates a shape puzzle for the largest ring in Natural Earth. Two matched cities make a spherical midpoint story. Check homonyms against `calculation.places`: the index prefers the largest namesake. `--plan` writes `story.json` and `voice.txt` without voice or render. The Diomede branch uses the bespoke two-clock sequence and local recordings. Use `python3 check_time.py` before changing its examples.
 
 ## One question, one verified answer
 
@@ -33,6 +33,29 @@ python3 make.py --story story.json --out out
 ```sh
 ffmpeg -v error -i out/film.mp4 -vf 'fps=1/5,scale=225:-2,tile=4x3' -frames:v 1 out/check.jpg
 ```
+
+## Direct the camera
+
+The film is shot with a real camera over the globe. It opens in space, dives to the first scene, and never stops moving. Each `mode` has a default move. Override it per scene with `camera`:
+
+```json
+{"mode": "pin", "label": "Suez", "points": [[32.55, 29.97]], "line": "…", "source": [0],
+ "camera": {"move": "dive", "zoom": 1.3, "pitch": 55, "heading": 40}}
+```
+
+| `move` | What happens | Good for |
+|---|---|---|
+| `orbit` | circles the place while pushing in | `target`, `outline` |
+| `dive` | falls from high up to one point | `pin` |
+| `follow` | flies along the arrow, then pulls back to show all of it | `route`, `height`, `width` |
+| `top` | looks almost straight down | `outline`, `cross`, comparing shapes |
+| `pullback` | leaves the ground and ends on the whole planet | the last scene |
+
+`zoom` 0.4–3 (1 fits the subject), `pitch` 0–62 degrees of tilt, `heading` degrees of turn. Change the move from scene to scene, keep at most two `top` scenes, and end on `pullback`. A country in focus rises out of the map by itself. Numbers in `height`, `width` and `route` labels count up.
+
+## Voice
+
+`--plan` writes `out/voice.txt`, the exact prompt for a Flowith voice-over (`generate_audio`, voiceover, Seed Audio 1.5). Save the result and pass it with `--take voice.mp3`. Captions keep your spelling; only the timing comes from the recording. Without `--take` the film uses the online Edge voice.
 
 For a new custom graphic, add the mode in `story.validate` and `Story.frame`. `art.py` supplies timed labels, shadows, flags, pointers and per-word captions in 1080×1920 design units. `episode.py` shows how to attach the same graphics to independent language timelines. Keep audio events tied to speech marks, not a fixed frame count.
 

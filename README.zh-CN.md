@@ -27,7 +27,7 @@
 
 ## 怎么用
 
-**一键做同款，不用装东西。** 其中三种已经是 Flowith 社区模板：[地图冷知识](https://flowith.io/community/map-facts-one-place-one-short?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=map-facts-zh)、[小橘子问为什么](https://flowith.io/community/pip-asks-why-a-3d-short?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=3d-story-zh)、[小球能逃出 100 层圆环吗](https://flowith.io/community/can-it-escape-100-rings?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=ball-escape-zh)。填一句话就出片。弹球模板只能换标题。
+**一键做同款，不用装东西。** 其中三种已经是 Flowith 社区模板：[地图冷知识](https://flowith.io/community/map-facts-one-place-one-short?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=map-facts-zh)、[小橘子问为什么](https://flowith.io/community/pip-asks-why-a-3d-short?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=3d-story-zh)、[小球能逃出 100 层圆环吗](https://flowith.io/community/can-it-escape-100-rings?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=ball-escape-zh)。填一句话或者贴整段脚本就出片。地图和小橘子两个模板用 Flowith 的 Seed Audio 1.5 配音，收积分。弹球模板只能换标题。
 
 **装进你的 Agent。** Claude Code、Codex 和其他支持 skill 的 Agent 都能用。
 
@@ -66,7 +66,8 @@ python3 make.py 'Tokyo to San Francisco' --out out/pacific
 
 ## 先知道这几件事
 
-- `map-facts` 和 `3d-story` 做新题目时，旁白用 `edge-tts` 调用在线的 Edge 语音服务。样片用的是 Seed Audio 1.5，所以样片更好听。商用前请看一下该服务的条款，或者换成自己的配音。
+- `map-facts` 和 `3d-story` 做新题目时，旁白默认用 `edge-tts` 调用在线的 Edge 语音服务，商用前请看一下它的条款。想要样片那样的声音：先跑 `make.py --plan`（`3d-story` 用 `--validate`），拿生成的 `voice.txt` 去用 Seed Audio 1.5 配音，再用 `--take voice.mp3` 传回来。字幕会按你给的录音对时间。我们在 Flowith 上配一段 41 秒的旁白花了 160 积分。
+- `map-facts` 是用一台会动的镜头拍一颗 3D 地球。每个分镜都能写 `move`、`zoom`、`pitch`、`heading` 来指挥镜头，见[用法](skills/map-facts/SKILL.md#direct-the-camera)。上面的地图样片是这套镜头之前做的，比你现在做出来的要平。
 - skill 会要求 Agent 查证并注明每个事实的出处。发布前请自己再核对一遍。
 - 想用原始素材重新渲染我们的样片，先运行 `python3 get_media.py history-story`（或 `fruit-drama`、`3d-story`）。
 - 平台要求标注 AI 生成时请标注。角色请用原创的。

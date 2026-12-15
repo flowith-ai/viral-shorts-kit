@@ -17,11 +17,12 @@ p.add_argument(
     help="Diomede only; story language comes from its JSON",
 )
 p.add_argument("--width", type=int, choices=[360, 720, 1080])
-p.add_argument("--voice", default="en-US-AndrewNeural")
+p.add_argument("--voice", default="en-US-AndrewNeural", help="online fallback voice")
+p.add_argument("--take", type=Path, help="Flowith voice-over of out/voice.txt; the film is timed to it")
 p.add_argument("--plan", action="store_true")
 a = p.parse_args()
 if any(
-    importlib.util.find_spec(n) is None for n in ("cv2", "numpy", "skia", "edge_tts")
+    importlib.util.find_spec(n) is None for n in ("cv2", "numpy", "skia", "edge_tts", "faster_whisper")
 ):
     env = Path.home() / ".cache/map-facts/env"
     py = env / "bin/python"
@@ -38,11 +39,10 @@ from render import render
 from story import auto, country, validate, cities, course
 
 if not a.topic and not a.story:
-    a.topic = (
-        json.loads(Path("inputs.json").read_text())["topic"]
-        if Path("inputs.json").exists()
-        else "Diomede"
-    )
+    given = json.loads(Path("inputs.json").read_text()) if Path("inputs.json").exists() else {}
+    a.topic = given.get("topic") or "Diomede"
+    if (len(a.topic) > 60 or given.get("direction")) and not a.plan:
+        sys.exit("This is a brief, not just a place name. Write out/story.json from it (kit/SKILL.md), then use --story.")
 a.out.mkdir(parents=True, exist_ok=True)
 if not a.story and any(
     t in a.topic.lower() for t in ["diomede", "代奥米德", "迪奥米德", "白令海峡的两座"]
@@ -70,9 +70,13 @@ else:
         print("Atlas shape story:", key)
         j = auto(key)
     validate(j)
+    from voice import brief
+
+    lines = [x["line"] for x in j["scenes"]]
+    (a.out / "voice.txt").write_text(brief(lines, j.get("lang") == "zh"))
+    if a.plan and not a.story:
+        (a.out / "story.json").write_text(json.dumps(j, indent=2, ensure_ascii=False))
     (a.out / "sources.json").write_text(json.dumps(j, indent=2, ensure_ascii=False))
     if not a.plan:
-        film = Story(j, a.width or 720, a.voice)
-        for start in film.hits:
-            film.frame(start + 0.35)
+        film = Story(j, a.width or 720, a.voice, a.take)
         render(film, a.out, "film")

@@ -93,6 +93,23 @@ def speak(texts, lang, tmp):
     return starts, sub
 
 
+def from_take(take, texts, lang, tmp):
+    """Same result as speak(), timed from one Flowith voice-over of the whole script."""
+    from voice import timed
+
+    wav, rows, secs = timed(take, texts, lang == "zh", tmp / "speech")
+    with wave.open(str(wav)) as f:
+        x = np.frombuffer(f.readframes(f.getnframes()), "<i2")
+    with wave.open(str(tmp / "reader.wav"), "wb") as w:
+        w.setparams((1, 2, 48000, 0, "NONE", "none"))
+        w.writeframes(np.r_[x, np.zeros(8500, "<i2")].tobytes())
+    flat = [tok for row in rows for tok in row]
+    for a, b in zip(flat, flat[1:]):
+        a[2] = min(b[1], a[2] + 0.19)
+    starts = [0.0] + [max(0.0, row[0][1] - 0.09) for row in rows[1:]] + [secs + 8500 / 48000]
+    return starts, flat
+
+
 if __name__ == "__main__":
     plan = json.loads((Path(__file__).parent / "episodes/sky.json").read_text())
     print(speak([z[1] for z in plan["beats"]], "en", Path("skytest"))[0])
