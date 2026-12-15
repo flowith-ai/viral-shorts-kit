@@ -26,6 +26,8 @@ Where the numbers come from: YouTube view counts we read on December 14, 2026 fo
 
 ## Use it
 
+**One click, no setup.** Three of the formats are templates in the Flowith community: [Map facts](https://flowith.io/community/map-facts-one-place-one-short), [Pip asks why](https://flowith.io/community/pip-asks-why-a-3d-short) and [Ball escape](https://flowith.io/community/can-it-escape-100-rings). Type one line and get the film. In the ball escape template only the title changes.
+
 **With your agent.** Works with Claude Code, Codex and other agents that read skills.
 
 ```bash

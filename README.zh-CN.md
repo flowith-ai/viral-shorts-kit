@@ -4,7 +4,7 @@
 
 每种格式都给你 Agent skill、提示词和出片代码。不用转发，不用关注，不用留邮箱。
 
-[English](README.md) · [在线看 5 条样片](https://flowith-ai.github.io/viral-shorts-kit/) · 用 [Flowith](https://flowith.io/?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=intro-zh) 制作
+[English](README.md) · [在线看 5 条样片](https://flowith-ai.github.io/viral-shorts-kit/?lang=zh) · 用 [Flowith](https://flowith.io/?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=intro-zh) 制作
 
 | [![地图冷知识](docs/media/map-facts.jpg)](https://github.com/flowith-ai/viral-shorts-kit/releases/latest/download/map-facts-zh.mp4) | [![3D 讲为什么](docs/media/3d-story.jpg)](https://github.com/flowith-ai/viral-shorts-kit/releases/latest/download/3d-story-zh.mp4) | [![2D 历史小人物](docs/media/history-story.jpg)](https://github.com/flowith-ai/viral-shorts-kit/releases/latest/download/history-story-zh.mp4) | [![AI 水果短剧](docs/media/fruit-drama.jpg)](https://github.com/flowith-ai/viral-shorts-kit/releases/latest/download/fruit-drama-zh.mp4) | [![弹球逃脱](docs/media/ball-escape.jpg)](https://github.com/flowith-ai/viral-shorts-kit/releases/latest/download/ball-escape-zh.mp4) |
 |:---:|:---:|:---:|:---:|:---:|
@@ -25,6 +25,8 @@
 数字出处：GeoGlobeTales 和 Zelva 是我们 2026 年 12 月 14 日读到的 YouTube 播放数；Zack D. Films 来自 vidIQ（2026 年 10 月 21 日）；Fruit Love Island 来自[媒体](https://the-decoder.com/ai-generated-dating-show-pulls-10-million-views-per-episode-on-tiktok/)[报道](https://news.designrush.com/tiktok-series-fruit-love-island-ai-format-risk)。我们和这些频道没有关系，用了同样的格式也不保证有播放量。
 
 ## 怎么用
+
+**一键做同款，不用装东西。** 其中三种已经是 Flowith 社区模板：[地图冷知识](https://flowith.io/community/map-facts-one-place-one-short)、[小橘子问为什么](https://flowith.io/community/pip-asks-why-a-3d-short)、[小球能逃出 100 层圆环吗](https://flowith.io/community/can-it-escape-100-rings)。填一句话就出片。弹球模板只能换标题。
 
 **装进你的 Agent。** Claude Code、Codex 和其他支持 skill 的 Agent 都能用。
 

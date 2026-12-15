@@ -14,13 +14,13 @@
 @font-face{font-family:GM;src:url(fonts/GeistMono[wght].ttf);font-weight:100 900;font-display:swap}
 *{box-sizing:border-box;margin:0;padding:0}
 :root{--bg:#09090C;--fg:#fff;--mute:rgba(255,255,255,.58);--line:rgba(255,255,255,.08);--card:rgba(255,255,255,.035)}
-html{background:var(--bg);color:var(--fg);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+html{background:var(--bg);color:var(--fg);font-family:Inter,"PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 body{min-height:100vh;background:radial-gradient(1000px 700px at 80% -10%,rgba(124,92,255,.22),transparent 60%),radial-gradient(800px 600px at -10% 30%,rgba(63,210,255,.10),transparent 60%)}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1180px;margin:0 auto;padding:28px 24px 80px}
 .bar{display:flex;justify-content:space-between;align-items:center}
 .brand{display:flex;align-items:center;gap:10px;font-weight:650;font-size:17px}
-.pill{font-family:GM;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:8px 14px;border:1px solid var(--line);border-radius:999px;color:var(--mute)}
+.pill{background:none;cursor:pointer;font-family:GM;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:8px 14px;border:1px solid var(--line);border-radius:999px;color:var(--mute)}
 .hero{text-align:center;padding:84px 0 40px}
 h1{font-size:clamp(32px,9.6vw,96px);line-height:.98;letter-spacing:-.045em;font-weight:800}
 h1 span{color:var(--mute)}
@@ -45,6 +45,9 @@ h1 span{color:var(--mute)}
 .pt{font-size:13px;color:var(--mute);line-height:1.35}
 .acts{display:flex;gap:8px;margin-top:auto}
 .acts a{flex:1;white-space:nowrap;padding:0 12px;justify-content:center;height:44px;font-size:14px;border-radius:12px}
+.dl{font-size:13px;color:var(--mute);text-align:center;margin-top:-2px;text-decoration:underline;text-underline-offset:3px}
+.pn{white-space:nowrap}
+:lang(zh-CN) h1{letter-spacing:-.02em;line-height:1.12;font-size:clamp(30px,8vw,84px)}
 .soon{border-style:dashed;display:flex;align-items:center;justify-content:center;text-align:center;padding:40px;color:var(--mute);font-size:15px;line-height:1.6}
 .soon b{display:block;color:var(--fg);font-size:20px;margin-bottom:8px}
 footer{margin-top:64px;text-align:center;color:rgba(255,255,255,.42);font-size:13px;line-height:1.7}
@@ -58,46 +61,63 @@ footer a{text-decoration:underline;text-underline-offset:3px}
 <div class="wrap">
   <div class="bar">
     <a class="brand" href="https://flowith.io/?utm_source=github&utm_medium=pages&utm_campaign=viral-shorts-kit">Flowith</a>
-    <span class="pill">Free drops</span>
+    <button class="pill" id="lang">中文</button>
   </div>
 
   <section class="hero">
-    <h1>No repost. No follow.<br><span>Just the files.</span></h1>
-    <p class="sub">The faceless Shorts formats pulling <b>millions of views</b>, open-sourced. Each one comes with the agent skill, every prompt and the code that renders the video. Every sample below was made by Codex on a Flowith canvas from one written brief.</p>
+    <h1 data-t="h1">No repost. No follow.<br><span>Just the files.</span></h1>
+    <p class="sub" data-t="sub">The faceless Shorts formats pulling <b>millions of views</b>, open-sourced. Each one comes with the agent skill, every prompt and the code that renders the video. Every sample below was made by Codex on a Flowith canvas from one written brief.</p>
     <div class="cta">
-      <button class="btn pri code" id="copy">npx skills add flowith-ai/viral-shorts-kit<em>Copy</em></button>
-      <a class="btn" href="https://github.com/flowith-ai/viral-shorts-kit">Get everything on GitHub ↗</a>
+      <button class="btn pri code" id="copy">npx skills add flowith-ai/viral-shorts-kit<em data-t="copy">Copy</em></button>
+      <a class="btn" data-t="gh" href="https://github.com/flowith-ai/viral-shorts-kit">Get everything on GitHub ↗</a>
     </div>
-    <p class="note">Works with Claude Code, Codex and other agents that read skills.</p>
+    <p class="note" data-t="note">Works with Claude Code, Codex and other agents that read skills.</p>
   </section>
 
   <section class="grid" id="grid"></section>
 
-  <footer>
+  <footer data-t="foot">
     Free. Code under MIT, samples and prompts under CC BY 4.0. No email, no signup.<br>
     Every number says where it comes from and when. We are not affiliated with these channels.<br>
     <a href="https://github.com/flowith-ai/viral-shorts-kit">github.com/flowith-ai/viral-shorts-kit</a> · made with <a href="https://flowith.io/?utm_source=github&utm_medium=pages&utm_campaign=viral-shorts-kit">Flowith</a>
   </footer>
 </div>
-<div class="toast" id="toast">Copied. Paste it into your terminal.</div>
+<div class="toast" id="toast" data-t="toast">Copied. Paste it into your terminal.</div>
 <script src="formats.js"></script>
 <script>
+const ZH = {
+  h1: '不用转发，不用关注。<br><span>文件直接拿走。</span>',
+  sub: '在 Shorts 上拿到<b>百万播放</b>的不露脸格式，全部开源。每种都有 Agent skill、全部提示词和出片代码。下面每条样片，都是 Codex 在 Flowith 画布上照一份任务书做出来的。',
+  copy: '复制', gh: '去 GitHub 拿全部文件 ↗', note: '支持 Claude Code、Codex 和其他能读 skill 的 Agent。', toast: '已复制，粘贴到终端运行。',
+  foot: '免费。代码用 MIT，样片和提示词用 CC BY 4.0。不用邮箱，不用注册。<br>每个数字都写了来源和日期。我们和这些频道没有关系。<br><a href="https://github.com/flowith-ai/viral-shorts-kit">github.com/flowith-ai/viral-shorts-kit</a> · 用 <a href="https://flowith.io/?utm_source=github&utm_medium=pages&utm_campaign=viral-shorts-kit">Flowith</a> 制作',
+  make: '在 Flowith 做一条', film: '下载成片', skill: '拿 skill', next: '<b>下一期</b>POV 穿越历史、一路拉远到太空，还有更多。', title: '爆款短视频格式工具包 · Flowith 免费放送',
+};
+const EN = { make: 'Make one on Flowith', film: 'Get the film', skill: 'Get the skill', next: '<b>Next drop</b>Watch the repo for POV history, zoom-outs to space and more.', title: document.title };
+document.querySelectorAll('[data-t]').forEach((e) => { EN[e.dataset.t] = e.innerHTML; });
 const g = document.getElementById('grid');
-for (const f of FORMATS) {
-  const el = document.createElement('article'); el.className = 'f';
-  const media = f.loop
-    ? `<video src="${f.loop}" poster="${f.poster}" muted loop playsinline autoplay preload="metadata"></video>`
-    : `<img src="${f.poster}" alt="">`;
-  el.innerHTML = `<div class="v">${media}</div>
-    <div class="b"><div class="tag">Drop #${f.n} · ${f.kind}</div><div class="fn">${f.name}</div><div class="how">${f.how}</div>
+function show(lang) {
+  const zh = lang === 'zh', t = zh ? ZH : EN;
+  document.documentElement.lang = zh ? 'zh-CN' : 'en'; document.title = t.title;
+  document.querySelectorAll('[data-t]').forEach((e) => { e.innerHTML = t[e.dataset.t]; });
+  document.getElementById('lang').textContent = zh ? 'English' : '中文';
+  g.innerHTML = '';
+  for (const base of FORMATS) {
+    const f = zh ? { ...base, ...base.zh } : base;
+    const el = document.createElement('article'); el.className = 'f';
+    el.innerHTML = `<div class="v"><video src="${f.loop}" poster="${f.poster}" muted loop playsinline autoplay preload="metadata"></video></div>
+    <div class="b"><div class="tag">${zh ? '免费放送' : 'Drop'} #${f.n} · ${f.kind}</div><div class="fn">${f.name}</div><div class="how">${f.how}</div>
     <div class="proof"><span class="pn" style="color:${f.accent}">${f.proof}</span><span class="pt">${f.proofText}</span></div>
-    <div class="acts">${f.make ? `<a class="btn pri" href="${f.make}">Make one on Flowith</a>` : `<a class="btn pri" href="${f.film}">Get the film</a>`}<a class="btn" href="${f.files}">Get the skill</a></div></div>`;
-  if (f.pos) el.querySelector('.v > *').style.objectPosition = f.pos;
-  g.appendChild(el);
+    <div class="acts">${f.make ? `<a class="btn pri" href="${f.make}">${t.make}</a>` : `<a class="btn pri" href="${f.film}">${t.film}</a>`}<a class="btn" href="${f.files}">${t.skill}</a></div>
+    ${f.make ? `<a class="dl" href="${f.film}">${t.film}</a>` : ''}</div>`;
+    if (f.pos) el.querySelector('video').style.objectPosition = f.pos;
+    el.querySelector('video').muted = true; // innerHTML does not set the property, and autoplay needs it
+    g.appendChild(el);
+  }
+  const soon = document.createElement('article'); soon.className = 'f soon'; soon.innerHTML = `<div>${t.next}</div>`; g.appendChild(soon);
 }
-const soon = document.createElement('article'); soon.className = 'f soon';
-soon.innerHTML = '<div><b>Next drop</b>Watch the repo for POV history, zoom-outs to space and more.</div>';
-g.appendChild(soon);
+let lang = new URLSearchParams(location.search).get('lang') || ((navigator.language || '').startsWith('zh') ? 'zh' : 'en');
+show(lang);
+document.getElementById('lang').onclick = () => { lang = lang === 'zh' ? 'en' : 'zh'; history.replaceState(null, '', '?lang=' + lang); show(lang); };
 document.getElementById('copy').onclick = async () => {
   try { await navigator.clipboard.writeText('npx skills add flowith-ai/viral-shorts-kit'); } catch (e) {}
   const t = document.getElementById('toast'); t.classList.add('on'); setTimeout(() => t.classList.remove('on'), 1800);
