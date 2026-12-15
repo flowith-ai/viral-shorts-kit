@@ -1,0 +1,15 @@
+node_modules/
+out/
+build/
+.DS_Store
+*.blend1
+__pycache__/
+.worktrees/
+skills/**/__pycache__/
+skills/history-story/example/media/
+skills/history-story/example/keys/
+skills/fruit-drama/example/**/raw/
+skills/3d-story/assets/clean.mp4
+skills/3d-story/assets/cuts/
+fruit-runs/
+*.zip

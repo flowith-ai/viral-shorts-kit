@@ -1,0 +1,139 @@
+{
+  "type": "object",
+  "properties": {
+    "subject": {
+      "type": "string"
+    },
+    "verified": {
+      "type": "boolean"
+    },
+    "correction": {
+      "type": "string"
+    },
+    "staging": {
+      "type": "string"
+    },
+    "look": {
+      "type": "string"
+    },
+    "poster_en": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "poster_zh": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "pinpoint": {
+            "type": "string"
+          },
+          "support": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title",
+          "url",
+          "pinpoint",
+          "support"
+        ]
+      }
+    },
+    "beats": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "en": {
+            "type": "string"
+          },
+          "zh": {
+            "type": "string"
+          },
+          "refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "picture": {
+            "type": "string"
+          },
+          "action": {
+            "type": "string"
+          },
+          "sound": {
+            "type": "string",
+            "enum": [
+              "none",
+              "swoosh",
+              "clink",
+              "pop",
+              "paper",
+              "tick",
+              "twinkle",
+              "thump",
+              "slosh",
+              "bell",
+              "lock",
+              "cash",
+              "wave",
+              "hinge",
+              "boing",
+              "crack",
+              "drop",
+              "dust"
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "en",
+          "zh",
+          "refs",
+          "picture",
+          "action",
+          "sound"
+        ]
+      },
+      "minItems": 12,
+      "maxItems": 12
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "subject",
+    "verified",
+    "correction",
+    "staging",
+    "look",
+    "poster_en",
+    "poster_zh",
+    "sources",
+    "beats"
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "subject": "Frederic Tudor",
+  "verified": true,
+  "correction": "The first trip had ice to sell; it did not all melt en route. Insufficient storage, limited early sales and costs made the first trip a loss. Tudor’s imprisonment occurred several years later.",
+  "staging": "The moustached deckhand is fictional. The anthropomorphic ice, refusal gestures and bar scene are dramatizations. The public-domain baseline map shows a schematic route.",
+  "look": "Fictional barrel-chested deckhand, red wool cap, walrus moustache, navy stripes. One cyan block with a chipped top corner and ink bean eyes.",
+  "poster_en": [
+    "HE SOLD",
+    "WINTER"
+  ],
+  "poster_zh": [
+    "他把冬天",
+    "卖了出去"
+  ],
+  "sources": [
+    {
+      "id": "BOS",
+      "title": "How a Massachusetts man invented the global ice market",
+      "url": "https://www.bostonglobe.com/ideas/2014/12/19/how-massachusetts-man-invented-global-ice-market/aoJjlHGR4Kj53Z62ZQrhrJ/story.html",
+      "pinpoint": "1770–1806 setup and the barkeepers passage",
+      "support": "Boston Gazette wording and free ice offered to some bartenders"
+    },
+    {
+      "id": "KER",
+      "title": "How Pioneering Entrepreneurs Helped 19th-Century America Keep Cool",
+      "url": "https://historynet.com/how-pioneering-entrepreneurs-helped-19th-century-america-keep-cool/",
+      "pinpoint": "The Favorite and first Havana icehouse paragraphs",
+      "support": "Brig purchase, arrival, no storage, losses and later imprisonment for debt"
+    },
+    {
+      "id": "SHA",
+      "title": "A Contingent Commodity",
+      "url": "https://doi.org/10.1017/S0165115326100886",
+      "pinpoint": "A Slippery Speculation; the Tuscany paragraph",
+      "support": "Martinique losses and weak early uptake, four-month 1833 voyage, ~100 tons and use of sawdust"
+    },
+    {
+      "id": "LIT",
+      "title": "Cold Mine: Littlefield’s voyage record",
+      "url": "https://4score.org/node/5402",
+      "pinpoint": "Passage quoting captain Clement Littlefield",
+      "support": "1833 arrival with 100 tons"
+    },
+    {
+      "id": "KIR",
+      "title": "Ice King Frederic Tudor was one cool character",
+      "url": "https://www.bostonglobe.com/business/2018/08/17/ice-king-frederic-tudor-was-one-cool-character/kIVcwIQQP2IFOfykqpFx1O/story.html",
+      "pinpoint": "The later years; burial",
+      "support": "Tudor became wealthy and died a millionaire"
+    }
+  ],
+  "beats": [
+    {
+      "en": "This little guy’s|about to sail|to the Caribbean.|There’s just|one problem.|He melts.",
+      "zh": "这小家伙|要坐船去加勒比海了|可它有个毛病|怕热|它会化呀！",
+      "refs": [
+        "KER"
+      ],
+      "picture": "Open the associated Tudor key as a style and composition guide: A slippery passenger",
+      "action": "Sailor glances down as the nervous ice melts.",
+      "sound": "drop"
+    },
+    {
+      "en": "It’s 1806.|Frederic Tudor|wants to sell ice|from a frozen pond|near Boston.|Nobody wants|to ship it,|so he buys|his own boat.",
+      "zh": "1806年|弗雷德里克·都铎|想把波士顿附近|池塘里的冰|运到热带去卖|船主们都不肯接这单|他索性自己买了条船",
+      "refs": [
+        "KER"
+      ],
+      "picture": "Open the associated Tudor key as a style and composition guide: The winter harvest",
+      "action": "Cut pond ice is pulled aboard a brig.",
+      "sound": "crack"
+    },
+    {
+      "en": "Even the|Boston Gazette|gets a joke in.|They hope|it won’t be a|“slippery speculation.”",
+      "zh": "连当地报纸都打趣|说这买卖|可得当心脚底打滑",
+      "refs": [
+        "BOS"
+      ],
+      "picture": "Open the associated Tudor key as a style and composition guide: The joke",
+      "action": "Men laugh at a broadsheet.",
+      "sound": "paper"
+    },
+    {
+      "en": "So, the ice|melts on the way,|right?",
+      "zh": "你猜|这一船冰|是不是半路就化光了？",
+      "refs": [
+        "KER"
+      ],
+      "picture": "Open the associated Tudor key as a style and composition guide: Under a broiling sun",
+      "action": "The hatch opens and sunlight hits the ice.",
+      "sound": "swoosh"
+    },
+    {
+      "en": "Nope.|It makes it|to Martinique.|It’s what|happens next|that ruins the deal.",
+      "zh": "猜错了！|冰真就运到了|马提尼克岛|麻烦出在靠岸以后",
+      "refs": [
+        "SHA"
+      ],
+      "picture": "Open the associated Tudor key as a style and composition guide: Landfall in Martinique",
+      "action": "Sailor holds up a solid block after landfall.",
+      "sound": "pop"
+    },
+    {
+      "en": "No icehouse.|Hardly any buyers.|Now it’s melting.|Tudor loses|thousands of dollars.",
+      "zh": "没冰窖|也没几个人肯买|这下|冰可真化了|都铎赔了几千美元",
+      "refs": [
+        "SHA"
+      ],
+      "picture": "Open the associated Tudor key as a style and composition guide: Where are the buyers",
+      "action": "Market shoppers recede, leaving unsold ice.",
+      "sound": "slosh"
+    },
+    {
+      "en": "Years later,|he winds up|in jail for debt.|So, how do you|get people|to pay for ice?",
+      "zh": "几年后|他还因为欠债|进了监狱|那怎么才能让人",
+      "refs": [
+        "KER"
+      ],
+      "picture": "Open the associated Tudor key as a style and composition guide: The price of debt",
+      "action": "A lock shuts on an empty prison cell.",
+      "sound": "lock"
+    },
+    {
+      "en": "You give it away.|Tudor offers|bartenders|ice for free.",
+      "zh": "掏钱买冰呢？|白送！|都铎先让酒馆老板|免费试用",
+      "refs": [
+        "BOS"
+      ],
+      "picture": "Open the associated Tudor key as a style and composition guide: On the house",
+      "action": "The deckhand refuses a bartender’s coin and waves it back.",
+      "sound": "bell"
+    },
+    {
+      "en": "Picture your first|ice-cold drink|on a blazing|hot day.|Now, would you|go back to warm?",
+      "zh": "想想看|大热天|头一回喝到|加了冰的饮料|再给你换杯温的|你还乐意吗？",
+      "refs": [
+        "BOS"
+      ],
+      "picture": "Open the associated Tudor key as a style and composition guide: First sip",
+      "action": "She takes a sip and smiles, then frowns.",
+      "sound": "clink"
+    },
+    {
+      "en": "He works on|better icehouses.|His crews|pack the ice|in sawdust|to slow the melt.",
+      "zh": "他琢磨着|怎么把冰窖修得更好|工人们用锯末|裹住冰块|让冰化得慢一点",
+      "refs": [
+        "SHA"
+      ],
+      "picture": "Open the associated Tudor key as a style and composition guide: A sawdust blanket",
+      "action": "Sawdust pours into a crate and the ice smiles.",
+      "sound": "dust"
+    },
+    {
+      "en": "In 1833,|a ship leaves Boston,|rounds the tip|of Africa|and reaches|Calcutta, India.|Four months|at sea.|And there’s still|a hundred tons|of ice on board.",
+      "zh": "1833年|一艘船从波士顿出发|绕过非洲南端|开到了印度的加尔各答|在海上漂了四个月|船上居然还剩",
+      "refs": [
+        "LIT"
+      ],
+      "picture": "Open the associated Tudor key as a style and composition guide: Rounding the Cape",
+      "action": "A sailing ship rises on a wave.",
+      "sound": "wave"
+    },
+    {
+      "en": "Tudor becomes|a millionaire.|The Ice King.|He sold winter|by the glass.",
+      "zh": "一百吨冰！|都铎成了百万富翁|人们管他叫冰王|他把冬天|一杯一杯地|卖了出去",
+      "refs": [
+        "KIR"
+      ],
+      "picture": "Open the associated Tudor key as a style and composition guide: His frozen majesty",
+      "action": "A tiny crown descends onto a block.",
+      "sound": "twinkle"
+    }
+  ]
+}
