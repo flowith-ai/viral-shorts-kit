@@ -1,0 +1,302 @@
+{
+ "3d-story": [
+  {
+   "path": "skills/3d-story/assets/clean.mp4",
+   "asset": "3d-story-clean.mp4",
+   "size": 99942504,
+   "sha256": "8d496658c2fa542610ba2b52e8a1b3e62993d24703499482a5e4c856c62d4f72"
+  },
+  {
+   "path": "skills/3d-story/assets/cuts/en.blend",
+   "asset": "3d-story-cuts-en.blend",
+   "size": 265302,
+   "sha256": "158610eb8eb6e991b4f3d2ca231c40cd633aea059456f0ab9fb3490b65ea9a29"
+  },
+  {
+   "path": "skills/3d-story/assets/cuts/en.srt",
+   "asset": "3d-story-cuts-en.srt",
+   "size": 4659,
+   "sha256": "bb2e5a48b6ad9794ea496a2d8cdc9d6b4cd51640027fa7b74bacff5a46ad9787"
+  },
+  {
+   "path": "skills/3d-story/assets/cuts/en.wav",
+   "asset": "3d-story-cuts-en.wav",
+   "size": 9420844,
+   "sha256": "60cede1f316dca0cb20ee02558cb73e90493dbaa871363bf67391c8671b1c15c"
+  },
+  {
+   "path": "skills/3d-story/assets/cuts/zh.blend",
+   "asset": "3d-story-cuts-zh.blend",
+   "size": 14424311,
+   "sha256": "75c101fb2e32fcfab5b23e75332fa10b32cbac6328dbb31865811ae0ccf9e1cd"
+  },
+  {
+   "path": "skills/3d-story/assets/cuts/zh.srt",
+   "asset": "3d-story-cuts-zh.srt",
+   "size": 4268,
+   "sha256": "fe0d8d04129d5a7e601003612a7b88fb1116488ebf2069574e197aebe6a64355"
+  },
+  {
+   "path": "skills/3d-story/assets/cuts/zh.wav",
+   "asset": "3d-story-cuts-zh.wav",
+   "size": 9862444,
+   "sha256": "0dd96c12a6403ac4b6334e4250ec3398a26b3ebba01431e58bdf3b46ad626a25"
+  }
+ ],
+ "fruit-drama": [
+  {
+   "path": "skills/fruit-drama/example/return-my-dad/raw/A.mp4",
+   "asset": "fruit-drama-raw-a.mp4",
+   "size": 32282879,
+   "sha256": "6a77e23bf4751c845bc43fb5d8b8bdb25b4f14c6104e594aa96fe65cd405b2e3"
+  },
+  {
+   "path": "skills/fruit-drama/example/return-my-dad/raw/A.png",
+   "asset": "fruit-drama-raw-a.png",
+   "size": 3800448,
+   "sha256": "a5d12c0075e761c1f1a5353268df763f15a59b8912893c263e1e93a429bebc2d"
+  },
+  {
+   "path": "skills/fruit-drama/example/return-my-dad/raw/B.mp4",
+   "asset": "fruit-drama-raw-b.mp4",
+   "size": 12780555,
+   "sha256": "7f80420093baebb06d8946afe7e83d08883ab23a23665dd0651f7a71544ce663"
+  },
+  {
+   "path": "skills/fruit-drama/example/return-my-dad/raw/B.png",
+   "asset": "fruit-drama-raw-b.png",
+   "size": 3543381,
+   "sha256": "13bb1f7219d31f058017b2173161b119b2c907c8984ec044d9a72c3739e1d125"
+  },
+  {
+   "path": "skills/fruit-drama/example/return-my-dad/raw/C.mp4",
+   "asset": "fruit-drama-raw-c.mp4",
+   "size": 30725320,
+   "sha256": "a6518fcee08edb5d8b8f46668f8044d7abd1d2b0f0b316f4300290d16e4fdc86"
+  },
+  {
+   "path": "skills/fruit-drama/example/return-my-dad/raw/C.png",
+   "asset": "fruit-drama-raw-c.png",
+   "size": 3871249,
+   "sha256": "a076f627e09a57d70319a41d680dbb1a40f173fa3a595a3c05e1962c56bc03a6"
+  },
+  {
+   "path": "skills/fruit-drama/example/return-my-dad/raw/D.mp4",
+   "asset": "fruit-drama-raw-d.mp4",
+   "size": 45260885,
+   "sha256": "5f121f38403bb17d8fcbc6e10c8bc012c87062ab05251d50caf5b74673573a3b"
+  },
+  {
+   "path": "skills/fruit-drama/example/return-my-dad/raw/D.png",
+   "asset": "fruit-drama-raw-d.png",
+   "size": 3851546,
+   "sha256": "be10788dd96aa8ef5455b5d63997647e1978f47873ad13cb426453daccae6828"
+  },
+  {
+   "path": "skills/fruit-drama/example/return-my-dad/raw/cast.png",
+   "asset": "fruit-drama-raw-cast.png",
+   "size": 4458780,
+   "sha256": "a99966304002c4943a853e0e41c422c160b8672300ca7528acd2c1ddcc4f2dad"
+  },
+  {
+   "path": "skills/fruit-drama/example/return-my-dad/raw/poster.png",
+   "asset": "fruit-drama-raw-poster.png",
+   "size": 3310915,
+   "sha256": "bfae1eb9e41e55d15d1333857dffc85fe963c0eb4718256bc9947e291f1c8238"
+  }
+ ],
+ "history-story": [
+  {
+   "path": "skills/history-story/example/keys/K01 · A slippery passenger.png",
+   "asset": "history-story-keys-k01-a-slippery-passenger.png",
+   "size": 4428827,
+   "sha256": "9d6a7c98fff65e9b0972681182a3d30de479bdea066b94b3db7ecae76951203b"
+  },
+  {
+   "path": "skills/history-story/example/keys/K02 · The winter harvest.png",
+   "asset": "history-story-keys-k02-the-winter-harvest.png",
+   "size": 4537256,
+   "sha256": "45757e5e58d6a965591bb88488cc7bf455cf26b4d1dad3cf57110180b2f33cb1"
+  },
+  {
+   "path": "skills/history-story/example/keys/K03 · Boston buys a boat.png",
+   "asset": "history-story-keys-k03-boston-buys-a-boat.png",
+   "size": 4869006,
+   "sha256": "a27429b4071d8329d8ab8f985db2ba6959fef531eb2573d0184bcc215997876b"
+  },
+  {
+   "path": "skills/history-story/example/keys/K04 · The joke.png",
+   "asset": "history-story-keys-k04-the-joke.png",
+   "size": 4848587,
+   "sha256": "ede86ac433f42b14e4f3c2bca6a691d71e62bd651b21e368c79068c10b8e7d03"
+  },
+  {
+   "path": "skills/history-story/example/keys/K05 · Under a broiling sun.png",
+   "asset": "history-story-keys-k05-under-a-broiling-sun.png",
+   "size": 4298667,
+   "sha256": "f625f26c45f4bd3fa5c55586c7077859e1b4000d79d8b9bd7fcf3ad4adbb9489"
+  },
+  {
+   "path": "skills/history-story/example/keys/K06 · Landfall in Martinique.png",
+   "asset": "history-story-keys-k06-landfall-in-martinique.png",
+   "size": 4828345,
+   "sha256": "0c41378200415fd2a9ff7d4e3e3cbf76f4b21910c268626a525f82a25b0e5363"
+  },
+  {
+   "path": "skills/history-story/example/keys/K07 · Where are the buyers.png",
+   "asset": "history-story-keys-k07-where-are-the-buyers.png",
+   "size": 4543660,
+   "sha256": "0efdc3f0a43ae5adc11c0819ea61cbf9eb822d3391881cec930101054a1296b8"
+  },
+  {
+   "path": "skills/history-story/example/keys/K08 · Liquid assets.png",
+   "asset": "history-story-keys-k08-liquid-assets.png",
+   "size": 4300436,
+   "sha256": "dc406a6b8825c7277948566d88006fac011bd654978655f3a248f1167db21fd0"
+  },
+  {
+   "path": "skills/history-story/example/keys/K09 · The price of debt.png",
+   "asset": "history-story-keys-k09-the-price-of-debt.png",
+   "size": 4255106,
+   "sha256": "535b31a223b895a4f6b845bfc7abe460b52ea5ae2cdf8689f91bc5a02d0ab798"
+  },
+  {
+   "path": "skills/history-story/example/keys/K10 · On the house.png",
+   "asset": "history-story-keys-k10-on-the-house.png",
+   "size": 4544544,
+   "sha256": "43f45c90c16e3603654b47fd1049a154afb5681ce9cc28b1b48070b751a25cf9"
+  },
+  {
+   "path": "skills/history-story/example/keys/K11 · First sip.png",
+   "asset": "history-story-keys-k11-first-sip.png",
+   "size": 4989121,
+   "sha256": "79c56b517a1184d28cda2c155e11bf777ce1c3b3ed37a17f54d2d1ebbdd62ef0"
+  },
+  {
+   "path": "skills/history-story/example/keys/K12 · Clink.png",
+   "asset": "history-story-keys-k12-clink.png",
+   "size": 4290207,
+   "sha256": "8f60484e3e36de6a7e08197b7f814cc6b3510734465d56c23acde66f5636cbd7"
+  },
+  {
+   "path": "skills/history-story/example/keys/K13 · A house for winter.png",
+   "asset": "history-story-keys-k13-a-house-for-winter.png",
+   "size": 4723310,
+   "sha256": "7214147cc781ccbc44b774efdd6babb1b27a1c5c2ed46919211c2323ebd96da2"
+  },
+  {
+   "path": "skills/history-story/example/keys/K14 · A sawdust blanket.png",
+   "asset": "history-story-keys-k14-a-sawdust-blanket.png",
+   "size": 4471600,
+   "sha256": "23e44166a6318a4f50750cbe4761f048d79ac5cd5096a6f701b798cfe30909be"
+  },
+  {
+   "path": "skills/history-story/example/keys/K15 · Rounding the Cape.png",
+   "asset": "history-story-keys-k15-rounding-the-cape.png",
+   "size": 4526314,
+   "sha256": "ef6023cd990674599ff6c58badf7df9c17d3b260d22739b0b428c1bae8e9f440"
+  },
+  {
+   "path": "skills/history-story/example/keys/K16 · The Hooghly at dawn.png",
+   "asset": "history-story-keys-k16-the-hooghly-at-dawn.png",
+   "size": 5002411,
+   "sha256": "2522c2b323a64c4d7934a9777870127f27408d764d4810f1222746762d47550d"
+  },
+  {
+   "path": "skills/history-story/example/keys/K17 · The hold is full.png",
+   "asset": "history-story-keys-k17-the-hold-is-full.png",
+   "size": 4680312,
+   "sha256": "7f6ff268cfd5cf17173ca7f76fe32ad8f5f0c445be1ee5decdd2b276be5f964f"
+  },
+  {
+   "path": "skills/history-story/example/keys/K18 · His frozen majesty.png",
+   "asset": "history-story-keys-k18-his-frozen-majesty.png",
+   "size": 4444464,
+   "sha256": "aba087aaa0d9b425314fd4ae05bc8eb5fd3c7494949dbf7cb4f268be774f79e2"
+  },
+  {
+   "path": "skills/history-story/example/keys/K19 · Boston in 1806.png",
+   "asset": "history-story-keys-k19-boston-in-1806.png",
+   "size": 4583972,
+   "sha256": "f2c736cf944c9269b8209660eb95481bd63f60563de6db32f2b8fa3fa4152078"
+  },
+  {
+   "path": "skills/history-story/example/keys/K20 · No takers.png",
+   "asset": "history-story-keys-k20-no-takers.png",
+   "size": 4140095,
+   "sha256": "c36537795bb2bd1d5f53c5bd333b0bc1640f9cb8a1d20a15e1f5fd5a7d825a26"
+  },
+  {
+   "path": "skills/history-story/example/keys/K21 · The purchase.png",
+   "asset": "history-story-keys-k21-the-purchase.png",
+   "size": 4363989,
+   "sha256": "c7bd0f8a33467defa536a3b067732b98bb7bb8d8b793da698b35c96d0de10a27"
+  },
+  {
+   "path": "skills/history-story/example/media/A · Buy the ship.mp4",
+   "asset": "history-story-media-a-buy-the-ship.mp4",
+   "size": 28194196,
+   "sha256": "9a1d81168301261fa7fa3d72d587a47479c8288e43c886a8981fd7dbe90ebd4e"
+  },
+  {
+   "path": "skills/history-story/example/media/B · The wrong punch line.mp4",
+   "asset": "history-story-media-b-the-wrong-punch-line.mp4",
+   "size": 23348448,
+   "sha256": "ebe1268ca9dc96535d4bb88e707d6d91e042192823b2c3d1724edc51d818cbe6"
+  },
+  {
+   "path": "skills/history-story/example/media/C · The disappearing act.mp4",
+   "asset": "history-story-media-c-the-disappearing-act.mp4",
+   "size": 20950641,
+   "sha256": "20ec64b9363d1fe4a0e60db135e02ffd02e585fc44dbb070646f34f1c2767a94"
+  },
+  {
+   "path": "skills/history-story/example/media/D · Try going back to warm.mp4",
+   "asset": "history-story-media-d-try-going-back-to-warm.mp4",
+   "size": 20861191,
+   "sha256": "ce5639c419f45ae8c131a8964824c6fbcb65b5ab5d77b893e97befd9707a1601"
+  },
+  {
+   "path": "skills/history-story/example/media/E · Ship a winter.mp4",
+   "asset": "history-story-media-e-ship-a-winter.mp4",
+   "size": 28232131,
+   "sha256": "dfcdc4459c0777ef28c9235c752b97b821a920764cb1e58f1c37cc67442e70ec"
+  },
+  {
+   "path": "skills/history-story/example/media/F · By the glass.mp4",
+   "asset": "history-story-media-f-by-the-glass.mp4",
+   "size": 21624737,
+   "sha256": "26d2f2228181ac2a996a2af78cecb66bd34d5613164ed26212cbfa3d57d32c1e"
+  },
+  {
+   "path": "skills/history-story/example/media/G · The Boston gamble.mp4",
+   "asset": "history-story-media-g-the-boston-gamble.mp4",
+   "size": 20821701,
+   "sha256": "54a021ba5660b71772aeccb5f83afb2afcf65cc51764215f52c1e82096c44776"
+  },
+  {
+   "path": "skills/history-story/example/media/Master EN · He melts.mp3",
+   "asset": "history-story-media-master-en-he-melts.mp3",
+   "size": 1264624,
+   "sha256": "0821c4f1dc21d2c1d35d633b65eceb081c56baff5dfa34f1a6e56d6cd4c47a9b"
+  },
+  {
+   "path": "skills/history-story/example/media/Master ZH · 一杯冬天.mp3",
+   "asset": "history-story-media-master-zh-zh.mp3",
+   "size": 1537551,
+   "sha256": "8d483786120138946eaa7da5f6fe257b3d9d8365c5ab8e5102dd3bc811a6bd63"
+  },
+  {
+   "path": "skills/history-story/example/media/Score · Small hours on the wharf.mp3",
+   "asset": "history-story-media-score-small-hours-on-the-wharf.mp3",
+   "size": 1422195,
+   "sha256": "4860d7e5ee8c2f3d46c5c99863f3aa9d8eff09865462592c65989bb1fa866183"
+  },
+  {
+   "path": "skills/history-story/example/media/route.mp4",
+   "asset": "history-story-media-route.mp4",
+   "size": 3872615,
+   "sha256": "65c6e0df392d4556c0faabd551a378d58dc28ef4188813b1142ab1b4e4185836"
+  }
+ ]
+}

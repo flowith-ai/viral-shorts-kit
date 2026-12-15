@@ -2,7 +2,7 @@
 
 The following are licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0):
 
-- the prompts, scripts, character sheets and story notes in `formats/*/`
+- the prompts, scripts, character sheets and story notes in `skills/*/`
 - the sample films and posters attached to the GitHub releases
 - the images in `docs/`
 

@@ -1,32 +1,43 @@
 #!/usr/bin/env python3
-"""Fetch the large source media for a sample. The skills run without it; you only need it to rebuild our films.
+"""Fetch the source takes of a sample. The skills run without them; you only need them to rebuild our films.
 
 python3 get_media.py history-story | fruit-drama | 3d-story
 """
-import io, os, sys, urllib.request, zipfile
+import hashlib, json, os, sys, urllib.request
 
-BASE = 'https://github.com/flowith-ai/viral-shorts-kit/releases/latest/download/'
-INTO = {
-    'history-story': ('history-story-media.zip', 'skills/history-story/example'),
-    'fruit-drama': ('fruit-drama-media.zip', 'skills/fruit-drama/example/return-my-dad'),
-    '3d-story': ('3d-story-media.zip', 'skills/3d-story/assets'),
-}
+BASE = 'https://github.com/flowith-ai/viral-shorts-kit/releases/download/media/'
+ROOT = os.path.dirname(os.path.abspath(__file__))
+
+
+def digest(path):
+    h = hashlib.sha256()
+    with open(path, 'rb') as f:
+        for block in iter(lambda: f.read(1 << 20), b''):
+            h.update(block)
+    return h.hexdigest()
+
 
 def main():
-    if len(sys.argv) != 2 or sys.argv[1] not in INTO:
+    with open(os.path.join(ROOT, 'media.json'), encoding='utf-8') as f:
+        sets = json.load(f)
+    if len(sys.argv) != 2 or sys.argv[1] not in sets:
         sys.exit(__doc__)
-    name, folder = INTO[sys.argv[1]]
-    root = os.path.join(os.path.dirname(os.path.abspath(__file__)), folder)
-    print('downloading', BASE + name)
-    with urllib.request.urlopen(BASE + name, timeout=600) as r:
-        data = io.BytesIO(r.read())
-    with zipfile.ZipFile(data) as z:
-        for m in z.namelist():
-            dest = os.path.realpath(os.path.join(root, m))
-            if not dest.startswith(os.path.realpath(root) + os.sep):
-                sys.exit('unexpected path in archive: ' + m)
-        z.extractall(root)
-    print('ready in', folder)
+    for m in sets[sys.argv[1]]:
+        dest = os.path.join(ROOT, *m['path'].split('/'))
+        if os.path.exists(dest) and os.path.getsize(dest) == m['size']:
+            continue
+        print(f"{m['size'] / 1e6:6.1f} MB  {m['path']}")
+        os.makedirs(os.path.dirname(dest), exist_ok=True)
+        part = dest + '.part'
+        with urllib.request.urlopen(BASE + m['asset'], timeout=600) as r, open(part, 'wb') as out:
+            for block in iter(lambda: r.read(1 << 20), b''):
+                out.write(block)
+        if digest(part) != m['sha256']:
+            os.remove(part)
+            sys.exit('checksum mismatch: ' + m['asset'] + ' (run again)')
+        os.replace(part, dest)
+    print('ready')
+
 
 if __name__ == '__main__':
     main()
