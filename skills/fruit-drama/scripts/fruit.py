@@ -85,8 +85,8 @@ def main():
         compose(job, a.out or job / "out")
         return
     story = (a.story or "").strip()
-    if not 1 <= len(story) <= 500:
-        p.error("Provide one premise (1–500 characters).")
+    if not 1 <= len(story) <= 2000:
+        p.error("Provide one premise (1–2,000 characters).")
     if a.plan:
         print(
             json.dumps(

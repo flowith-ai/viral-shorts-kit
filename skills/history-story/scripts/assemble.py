@@ -59,15 +59,19 @@ def conform(job,allow_stills=True):
         shots=[];fx=[];rests=[]
         for i,(key,a,b) in enumerate(segments):
             start,end=times[i:i+2];duration=end-start
-            if not 1.6<=duration<=13.8:raise ValueError(f'{lang} beat {i+1} is {duration:.1f}s: check narration against script')
+            if not .5<=duration<=24:raise ValueError(f'{lang} beat {i+1} is {duration:.1f}s: check narration against script')
+            if not 1.6<=duration<=13.8:warnings.append(f'{lang} beat {i+1} runs {duration:.1f}s: check its pace.')
             # Punch in along with the words, never add empty time to pad an edit.
-            count=max(1,min(5,round(duration/2.12)));nominal=[start+duration*j/count for j in range(1,count)]
+            count=max(1,min(9,round(duration/2.12)));nominal=[start+duration*j/count for j in range(1,count)]
             hits=[min([t for t,_ in cues if abs(t-n)<.40] or [n],key=lambda t:abs(t-n)) for n in nominal]
             boundaries=[start]+hits+[end]
             for j,t in enumerate(boundaries[:-1]):
                 m=(t-start)/duration;l=(boundaries[j+1]-start)/duration
-                z0,z1=[(1.045,1.107),(1.265,1.205),(1.02,1.074),(1.20,1.285),(1.03,1.10)][j]
+                z0,z1=[(1.045,1.107),(1.265,1.205),(1.02,1.074),(1.20,1.285),(1.03,1.10)][j%5]
                 how='cut' if j else {3:'wipe',6:'iris',9:'hit',11:'hit'}.get(i,'cut')
+                still=f'K{i+1:02d}'
+                if key!=still and still in files and duration>8.5 and j%3==2:      # a long beat returns to its drawing instead of slowing the clip to a crawl
+                    shots.append([t,still,0,1,z0,z1,.5,.47,how]);continue
                 shots.append([t,key,round(a+(b-a)*m,3),round(a+(b-a)*l,3),z0,z1,.5,.47,how])
             sound=story['beats'][i]['sound']
             if sound!='none':fx.append([round(start+.09,3),sound,.57])

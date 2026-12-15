@@ -27,3 +27,7 @@ python3 scripts/fruit.py --render example/return-my-dad --out ./return-my-dad
 ```
 
 The editable recipe, raw takes, and manual timings are in `example/return-my-dad/`. Code is MIT; sample media and third-party fonts/model files are credited separately.
+
+## One-click version
+
+People who don't want to install anything can make one from the Flowith template: https://flowith.io/community/fruit-drama-one-line-one-twist?utm_source=github&utm_medium=skill&utm_campaign=viral-shorts-kit&utm_content=fruit-drama

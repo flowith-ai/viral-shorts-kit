@@ -121,17 +121,21 @@ def save_json(p, obj):
 
 
 def preflight(asr=False):
-    for binary in ["ffmpeg", "ffprobe", "fc-match"]:
+    for binary in ["ffmpeg", "ffprobe"]:
         if not shutil.which(binary):
             raise RuntimeError("Missing " + binary)
     cap = sp.check_output(["ffmpeg", "-hide_banner", "-filters"], text=True)
     if re.search(r"\bass\s+V->V", cap) is None:
         raise RuntimeError("FFmpeg needs libass")
-    if "Noto Sans CJK SC" not in sp.check_output(
-        ["fc-match", "-f", "%{family}", "Noto Sans CJK SC:style=Bold"], text=True
+    if not (HERE / "fonts/NotoSansCJKsc-Bold.otf").is_file() and (
+        not shutil.which("fc-match")
+        or "Noto Sans CJK SC"
+        not in sp.check_output(
+            ["fc-match", "-f", "%{family}", "Noto Sans CJK SC:style=Bold"], text=True
+        )
     ):
         raise RuntimeError(
-            "Install Noto Sans CJK SC Bold (Linux: fonts-noto-cjk) before rendering."
+            "Put NotoSansCJKsc-Bold.otf in the fonts folder next to this script (Linux: fonts-noto-cjk)."
         )
     if asr:
         try:

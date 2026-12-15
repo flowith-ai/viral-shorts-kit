@@ -20,7 +20,7 @@ def main():
         if story.exists() and incoming!=load(story) and any(job.glob('K*.png')):raise ValueError('Use a new --job for another story. Existing media belong to the previous script.')
         save(story,incoming)
     if not story.is_file():
-        if not a.subject or not 1<=len(a.subject)<=120:ap.error('Give one historical name or event (1–120 characters).')
+        if not a.subject or not 1<=len(a.subject)<=2000:ap.error('Give one historical name or event (1–2,000 characters).')
         if a.assemble:ap.error('Copy checked story.json into --job before assembly.')
         save(story,research(a.subject.strip()))
     j=load(story)

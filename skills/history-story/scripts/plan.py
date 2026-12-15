@@ -34,6 +34,8 @@ def verify(j):
             if any(not s.strip() or len(s.strip())>limit for s in b[lang].split('|')):raise ValueError(f'Split long {lang} cue in beat {i} with |')
     totals=[len(' '.join(b['en'].replace('|',' ') for b in j['beats']).split()),sum(len(b['zh'].replace('|','')) for b in j['beats'])]
     if not(154<=totals[0]<=226 and 280<=totals[1]<=450):raise ValueError(f'Voice length out of range: {totals}')
+    for i,b in enumerate(j['beats'],1):      # about 14 s of speech; catch it before anything is paid for
+        if len(b['en'].replace('|',' ').split())>30 or len(b['zh'].replace('|',''))>56:raise ValueError(f'Beat {i} is too long to sit on one picture. Move a sentence to the next beat.')
     for lang in ['en','zh']:
         if len(j['poster_'+lang])!=2 or not all(w.strip() for w in j['poster_'+lang]):raise ValueError('Need a two-line cover')
     return totals

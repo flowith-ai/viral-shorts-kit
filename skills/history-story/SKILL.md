@@ -21,3 +21,7 @@ python3 make.py "Frederic Tudor" --out history-output
 Read `references/director.md` before writing a new story. Compare the popular version to the evidence, write both versions against the same twelve beats, and cite the consequential claims individually. Don't ask a generative model for legible dates or subtitles. Keep one original fictional recurring figure or prop, and use its first frame as the identity anchor for the subsequent eleven shots. Each 15-second reel should cover one ordered triplet, with a clear cut and one useful action per five seconds.
 
 Use the actual narration clock to place cuts and cues. For doubtful caption matches, correct the verified script or take, never use an ASR spelling as a historical correction. A failed reel can be replaced by crops on its three approved stills. Recheck `review.json` and view the proof at speech cues, transitions and the final payoff. Rendered captions sit near 80% of frame height; keep eyes, hands and necessary props clear of that line. If the factual spine or subject is unclear, stop before commission. Legal/source notes and dialogue go in `sources.md`, separate from the film.
+
+## One-click version
+
+People who don't want to install anything can make one from the Flowith template: https://flowith.io/community/one-person-one-true-story-2d-history-short?utm_source=github&utm_medium=skill&utm_campaign=viral-shorts-kit&utm_content=history-story
