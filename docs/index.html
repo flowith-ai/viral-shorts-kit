@@ -20,10 +20,9 @@ a{color:inherit;text-decoration:none}
 .wrap{max-width:1180px;margin:0 auto;padding:28px 24px 80px}
 .bar{display:flex;justify-content:space-between;align-items:center}
 .brand{display:flex;align-items:center;gap:10px;font-weight:650;font-size:17px}
-.brand i{width:28px;height:28px;border-radius:8px;background:linear-gradient(140deg,#fff,#bdb3ff);display:inline-block}
 .pill{font-family:GM;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:8px 14px;border:1px solid var(--line);border-radius:999px;color:var(--mute)}
 .hero{text-align:center;padding:84px 0 40px}
-h1{font-size:clamp(44px,7.4vw,96px);line-height:.98;letter-spacing:-.045em;font-weight:800}
+h1{font-size:clamp(32px,9.6vw,96px);line-height:.98;letter-spacing:-.045em;font-weight:800}
 h1 span{color:var(--mute)}
 .sub{max-width:640px;margin:26px auto 0;font-size:19px;line-height:1.5;color:var(--mute)}
 .sub b{color:var(--fg);font-weight:600}
@@ -31,13 +30,13 @@ h1 span{color:var(--mute)}
 .btn{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 22px;border-radius:14px;font-weight:600;font-size:16px;border:1px solid var(--line);background:var(--card);cursor:pointer;color:var(--fg)}
 .btn.pri{background:#fff;color:#09090C;border-color:#fff}
 .code{font-family:GM;font-size:14px;letter-spacing:0}
-.code em{font-style:normal;color:var(--mute);margin-left:8px;font-family:Inter;font-size:13px}
+.code em{font-style:normal;color:rgba(9,9,12,.5);margin-left:8px;font-family:Inter;font-size:13px}
 .note{margin-top:16px;font-size:13px;color:rgba(255,255,255,.4)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:20px;margin-top:56px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(330px,100%),1fr));gap:20px;margin-top:56px}
 .f{border:1px solid var(--line);background:var(--card);border-radius:28px;overflow:hidden;display:flex;flex-direction:column}
 .v{position:relative;aspect-ratio:9/12;background:#111;overflow:hidden}
 .v video,.v img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.tag{position:absolute;left:16px;top:16px;font-family:GM;font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:7px 11px;border-radius:999px;background:rgba(0,0,0,.55);backdrop-filter:blur(8px);color:#fff}
+.tag{font-family:GM;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:-4px}
 .b{padding:22px 22px 22px;display:flex;flex-direction:column;gap:14px;flex:1}
 .fn{font-size:23px;font-weight:700;letter-spacing:-.02em}
 .how{font-size:14px;color:var(--mute);line-height:1.45}
@@ -45,19 +44,20 @@ h1 span{color:var(--mute)}
 .pn{font-size:34px;font-weight:800;letter-spacing:-.04em}
 .pt{font-size:13px;color:var(--mute);line-height:1.35}
 .acts{display:flex;gap:8px;margin-top:auto}
-.acts a{flex:1;justify-content:center;height:44px;font-size:14px;border-radius:12px}
+.acts a{flex:1;white-space:nowrap;padding:0 12px;justify-content:center;height:44px;font-size:14px;border-radius:12px}
 .soon{border-style:dashed;display:flex;align-items:center;justify-content:center;text-align:center;padding:40px;color:var(--mute);font-size:15px;line-height:1.6}
 .soon b{display:block;color:var(--fg);font-size:20px;margin-bottom:8px}
 footer{margin-top:64px;text-align:center;color:rgba(255,255,255,.42);font-size:13px;line-height:1.7}
 footer a{text-decoration:underline;text-underline-offset:3px}
 .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);opacity:0;transition:.25s;background:#fff;color:#09090C;padding:12px 18px;border-radius:12px;font-weight:600;font-size:14px}
 .toast.on{opacity:1;transform:translateX(-50%)}
+@media(max-width:480px){.code{font-size:12px;padding:0 14px;white-space:nowrap}.code em{display:none}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="bar">
-    <a class="brand" href="https://flowith.io/?utm_source=github&utm_medium=pages&utm_campaign=viral-shorts-kit"><i></i>Flowith</a>
+    <a class="brand" href="https://flowith.io/?utm_source=github&utm_medium=pages&utm_campaign=viral-shorts-kit">Flowith</a>
     <span class="pill">Free drops</span>
   </div>
 
@@ -75,7 +75,7 @@ footer a{text-decoration:underline;text-underline-offset:3px}
 
   <footer>
     Free. Code under MIT, samples and prompts under CC BY 4.0. No email, no signup.<br>
-    Proof numbers are public view counts; each card says where they come from and when.<br>
+    Every number says where it comes from and when. We are not affiliated with these channels.<br>
     <a href="https://github.com/flowith-ai/viral-shorts-kit">github.com/flowith-ai/viral-shorts-kit</a> · made with <a href="https://flowith.io/?utm_source=github&utm_medium=pages&utm_campaign=viral-shorts-kit">Flowith</a>
   </footer>
 </div>
@@ -88,10 +88,11 @@ for (const f of FORMATS) {
   const media = f.loop
     ? `<video src="${f.loop}" poster="${f.poster}" muted loop playsinline autoplay preload="metadata"></video>`
     : `<img src="${f.poster}" alt="">`;
-  el.innerHTML = `<div class="v">${media}<span class="tag">Drop #${f.n} · ${f.kind}</span></div>
-    <div class="b"><div class="fn">${f.name}</div><div class="how">${f.how}</div>
+  el.innerHTML = `<div class="v">${media}</div>
+    <div class="b"><div class="tag">Drop #${f.n} · ${f.kind}</div><div class="fn">${f.name}</div><div class="how">${f.how}</div>
     <div class="proof"><span class="pn" style="color:${f.accent}">${f.proof}</span><span class="pt">${f.proofText}</span></div>
-    <div class="acts">${f.make ? `<a class="btn pri" href="${f.make}">Make one on Flowith</a>` : `<a class="btn pri" href="${f.film}">Download the film</a>`}<a class="btn" href="${f.files}">Get the skill</a></div></div>`;
+    <div class="acts">${f.make ? `<a class="btn pri" href="${f.make}">Make one on Flowith</a>` : `<a class="btn pri" href="${f.film}">Get the film</a>`}<a class="btn" href="${f.files}">Get the skill</a></div></div>`;
+  if (f.pos) el.querySelector('.v > *').style.objectPosition = f.pos;
   g.appendChild(el);
 }
 const soon = document.createElement('article'); soon.className = 'f soon';

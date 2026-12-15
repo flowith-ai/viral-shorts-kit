@@ -21,5 +21,5 @@ const FORMATS = [
   { n: '05', kind: '100% code · $0 AI fees', name: 'Ball escape', accent: '#B6FF3B',
     how: 'Balls bounce inside spinning rings and break out. Fixed-step physics, and the hits play a melody.',
     proof: '$0', proofText: 'in AI generation fees: code only, renders on a CPU',
-    poster: 'media/ball-escape.jpg', loop: 'media/ball-escape.mp4', film: REL + 'ball-escape-en.mp4', files: GH + 'ball-escape' },
+    poster: 'media/ball-escape.jpg', pos: '50% 15%', loop: 'media/ball-escape.mp4', film: REL + 'ball-escape-en.mp4', files: GH + 'ball-escape' },
 ];
