@@ -40,3 +40,7 @@ python3 assets/make.py 'Why is the sky blue?' --out out/sky
 - For a new cover reuse a clean reaction shot with breathing room. `assets/cover.py` rebuilds this episode's two covers. Keep the subject and title inside a centered 3:4 crop; inspect at phone size.
 
 See `LICENSE` and `CREDITS.md` for reusable art, code, fonts and voice terms.
+
+## One-click version
+
+People who don't want to install anything can make one from the Flowith template: https://flowith.io/community/pip-asks-why-a-3d-short?utm_source=github&utm_medium=skill&utm_campaign=viral-shorts-kit&utm_content=3d-story

@@ -21,3 +21,7 @@ The command writes `film.mp4` (1080 × 1920, 60 fps, 51 s, stereo), `cover.jpg`,
 For a new look, use `--draft` first. Check that the title fits on screen, impacts produce taps, the counter reaches zero at 46 s, the star reads at 48 s and the last frame cuts back to the first in motion. Deliver a full render only after every `qc.json` check passes. The result needs no additional music track.
 
 The simulation is in `physics.py`; `graphics.py` draws the optical effects and post-release choreography. `music.py` reads the event log, `render.py` pipes frames to FFmpeg, and `title.py` / `finish.py` typeset, encode and verify the delivery. Code: MIT. Included font notices: `scripts/fonts/OFL.txt`.
+
+## One-click version
+
+People who don't want to install anything can make one from the Flowith template: https://flowith.io/community/can-it-escape-100-rings?utm_source=github&utm_medium=skill&utm_campaign=viral-shorts-kit&utm_content=ball-escape

@@ -9,6 +9,7 @@
 | [![地图冷知识](docs/media/map-facts.jpg)](https://github.com/flowith-ai/viral-shorts-kit/releases/latest/download/map-facts-zh.mp4) | [![3D 讲为什么](docs/media/3d-story.jpg)](https://github.com/flowith-ai/viral-shorts-kit/releases/latest/download/3d-story-zh.mp4) | [![2D 历史小人物](docs/media/history-story.jpg)](https://github.com/flowith-ai/viral-shorts-kit/releases/latest/download/history-story-zh.mp4) | [![AI 水果短剧](docs/media/fruit-drama.jpg)](https://github.com/flowith-ai/viral-shorts-kit/releases/latest/download/fruit-drama-zh.mp4) | [![弹球逃脱](docs/media/ball-escape.jpg)](https://github.com/flowith-ai/viral-shorts-kit/releases/latest/download/ball-escape-zh.mp4) |
 |:---:|:---:|:---:|:---:|:---:|
 | **01 地图冷知识** | **02 3D 讲为什么** | **03 2D 历史小人物** | **04 AI 水果短剧** | **05 弹球逃脱** |
+| [**▶ 在 Flowith 做同款**](https://flowith.io/community/map-facts-one-place-one-short?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=cover-map-facts-zh) | [**▶ 在 Flowith 做同款**](https://flowith.io/community/pip-asks-why-a-3d-short?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=cover-3d-story-zh) | 模板准备中 | 模板准备中 | [**▶ 在 Flowith 做同款**](https://flowith.io/community/can-it-escape-100-rings?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=cover-ball-escape-zh) |
 
 点封面下载中文版成片。每条都是 Codex（GPT-6.3 Astra）在 Flowith 画布上，照一份任务书做出来的。
 
@@ -26,7 +27,7 @@
 
 ## 怎么用
 
-**一键做同款，不用装东西。** 其中三种已经是 Flowith 社区模板：[地图冷知识](https://flowith.io/community/map-facts-one-place-one-short)、[小橘子问为什么](https://flowith.io/community/pip-asks-why-a-3d-short)、[小球能逃出 100 层圆环吗](https://flowith.io/community/can-it-escape-100-rings)。填一句话就出片。弹球模板只能换标题。
+**一键做同款，不用装东西。** 其中三种已经是 Flowith 社区模板：[地图冷知识](https://flowith.io/community/map-facts-one-place-one-short?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=map-facts-zh)、[小橘子问为什么](https://flowith.io/community/pip-asks-why-a-3d-short?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=3d-story-zh)、[小球能逃出 100 层圆环吗](https://flowith.io/community/can-it-escape-100-rings?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=ball-escape-zh)。填一句话就出片。弹球模板只能换标题。
 
 **装进你的 Agent。** Claude Code、Codex 和其他支持 skill 的 Agent 都能用。
 

@@ -35,3 +35,7 @@ ffmpeg -v error -i out/film.mp4 -vf 'fps=1/5,scale=225:-2,tile=4x3' -frames:v 1 
 ```
 
 For a new custom graphic, add the mode in `story.validate` and `Story.frame`. `art.py` supplies timed labels, shadows, flags, pointers and per-word captions in 1080×1920 design units. `episode.py` shows how to attach the same graphics to independent language timelines. Keep audio events tied to speech marks, not a fixed frame count.
+
+## One-click version
+
+People who don't want to install anything can make one from the Flowith template: https://flowith.io/community/map-facts-one-place-one-short?utm_source=github&utm_medium=skill&utm_campaign=viral-shorts-kit&utm_content=map-facts

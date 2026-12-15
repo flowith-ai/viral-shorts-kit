@@ -9,6 +9,7 @@ You get the agent skill, the prompts and the code that renders the video. No rep
 | [![Map facts](docs/media/map-facts.jpg)](https://github.com/flowith-ai/viral-shorts-kit/releases/latest/download/map-facts-en.mp4) | [![3D why stories](docs/media/3d-story.jpg)](https://github.com/flowith-ai/viral-shorts-kit/releases/latest/download/3d-story-en.mp4) | [![2D history stories](docs/media/history-story.jpg)](https://github.com/flowith-ai/viral-shorts-kit/releases/latest/download/history-story-en.mp4) | [![AI fruit drama](docs/media/fruit-drama.jpg)](https://github.com/flowith-ai/viral-shorts-kit/releases/latest/download/fruit-drama-en.mp4) | [![Ball escape](docs/media/ball-escape.jpg)](https://github.com/flowith-ai/viral-shorts-kit/releases/latest/download/ball-escape-en.mp4) |
 |:---:|:---:|:---:|:---:|:---:|
 | **01 Map facts** | **02 3D why stories** | **03 2D history stories** | **04 AI fruit drama** | **05 Ball escape** |
+| [**▶ Make one on Flowith**](https://flowith.io/community/map-facts-one-place-one-short?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=cover-map-facts) | [**▶ Make one on Flowith**](https://flowith.io/community/pip-asks-why-a-3d-short?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=cover-3d-story) | Template coming | Template coming | [**▶ Make one on Flowith**](https://flowith.io/community/can-it-escape-100-rings?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=cover-ball-escape) |
 
 Click a cover to download that film. Codex (GPT-6.3 Astra) made each one on a Flowith canvas from a single written brief.
 
@@ -26,7 +27,7 @@ Where the numbers come from: YouTube view counts we read on December 14, 2026 fo
 
 ## Use it
 
-**One click, no setup.** Three of the formats are templates in the Flowith community: [Map facts](https://flowith.io/community/map-facts-one-place-one-short), [Pip asks why](https://flowith.io/community/pip-asks-why-a-3d-short) and [Ball escape](https://flowith.io/community/can-it-escape-100-rings). Type one line and get the film. In the ball escape template only the title changes.
+**One click, no setup.** Three of the formats are templates in the Flowith community: [Map facts](https://flowith.io/community/map-facts-one-place-one-short?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=map-facts), [Pip asks why](https://flowith.io/community/pip-asks-why-a-3d-short?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=3d-story) and [Ball escape](https://flowith.io/community/can-it-escape-100-rings?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=ball-escape). Type one line and get the film. In the ball escape template only the title changes.
 
 **With your agent.** Works with Claude Code, Codex and other agents that read skills.
 
