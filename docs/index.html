@@ -55,6 +55,7 @@ footer a{text-decoration:underline;text-underline-offset:3px}
 .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);opacity:0;transition:.25s;background:#fff;color:#09090C;padding:12px 18px;border-radius:12px;font-weight:600;font-size:14px}
 .toast.on{opacity:1;transform:translateX(-50%)}
 @media(max-width:480px){.code{font-size:12px;padding:0 14px;white-space:nowrap}.code em{display:none}}
+  .f{scroll-margin:24px}.f.hit{outline:2px solid rgba(255,255,255,.55);outline-offset:4px}
 </style>
 </head>
 <body>
@@ -103,7 +104,7 @@ function show(lang) {
   g.innerHTML = '';
   for (const base of FORMATS) {
     const f = zh ? { ...base, ...base.zh } : base;
-    const el = document.createElement('article'); el.className = 'f';
+    const el = document.createElement('article'); el.className = 'f'; el.id = f.loop.match(/media\/(.+?)(-zh)?\.mp4/)[1];
     el.innerHTML = `<div class="v"><video src="${f.loop}" poster="${f.poster}" muted loop playsinline autoplay preload="metadata"></video></div>
     <div class="b"><div class="tag">${zh ? '免费放送' : 'Drop'} #${f.n} · ${f.kind}</div><div class="fn">${f.name}</div><div class="how">${f.how}</div>
     <div class="proof"><span class="pn" style="color:${f.accent}">${f.proof}</span><span class="pt">${f.proofText}</span></div>
@@ -115,9 +116,15 @@ function show(lang) {
   }
   const soon = document.createElement('article'); soon.className = 'f soon'; soon.innerHTML = `<div>${t.next}</div>`; g.appendChild(soon);
 }
+// a post links straight to its format: ?utm_source=x#map-facts
+const from = new URLSearchParams(location.search).get('utm_source');
+function land() {
+  if (from) document.querySelectorAll('a[href*="flowith.io"]').forEach((a) => { const u = new URL(a.href); u.searchParams.set('utm_source', from); u.searchParams.set('utm_medium', 'social'); a.href = u; });
+  const el = location.hash && document.getElementById(location.hash.slice(1)); if (el) { el.scrollIntoView({ block: 'center' }); el.classList.add('hit'); }
+}
 let lang = new URLSearchParams(location.search).get('lang') || ((navigator.language || '').startsWith('zh') ? 'zh' : 'en');
-show(lang);
-document.getElementById('lang').onclick = () => { lang = lang === 'zh' ? 'en' : 'zh'; history.replaceState(null, '', '?lang=' + lang); show(lang); };
+show(lang); land();
+document.getElementById('lang').onclick = () => { lang = lang === 'zh' ? 'en' : 'zh'; const q = new URLSearchParams(location.search); q.set('lang', lang); history.replaceState(null, '', '?' + q); show(lang); land(); };
 document.getElementById('copy').onclick = async () => {
   try { await navigator.clipboard.writeText('npx skills add flowith-ai/viral-shorts-kit'); } catch (e) {}
   const t = document.getElementById('toast'); t.classList.add('on'); setTimeout(() => t.classList.remove('on'), 1800);
