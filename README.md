@@ -19,7 +19,7 @@ Click a cover to download that film. Codex (GPT-6.3 Astra) made each one on a Fl
 |---|---|---|---|---|
 | 01 [Map facts](skills/map-facts/SKILL.md) | a place, two cities or a geography question | a narrated satellite-map short, 40–75 s | code only, NASA and Natural Earth maps | GeoGlobeTales: 1.1B views on the 120 Shorts we checked |
 | 02 [3D why stories](skills/3d-story/SKILL.md) | an everyday "why" | a Blender cartoon that explains it, 45–60 s | Blender, code | Zack D. Films: 29.3M subscribers |
-| 03 [2D history stories](skills/history-story/SKILL.md) | a name from history | an illustrated true story with sources, 60–90 s | image model, 15 s video model, code | Zelva: 13.5M views in four weeks from 21 uploads |
+| 03 [2D history stories](skills/history-story/SKILL.md) | a name from history | an illustrated true story with sources, 60–90 s | image model, layered animation in code | Zelva: 13.5M views in four weeks from 21 uploads |
 | 04 [AI fruit drama](skills/fruit-drama/SKILL.md) | one line of plot | a talking fruit episode with a twist, about 60 s | image model, 15 s video model, code | Fruit Love Island: about 300M views reported in March 2026 |
 | 05 [Ball escape](skills/ball-escape/SKILL.md) | a title, a palette, a tune, a seed | a looping physics short where the hits play a tune, 51 s | code only | a long-running Shorts staple |
 
@@ -27,7 +27,7 @@ Where the numbers come from: YouTube view counts we read on December 14, 2026 fo
 
 ## Use it
 
-**One click, no setup.** All five are templates in the Flowith community: [Map facts](https://flowith.io/community/map-facts-one-place-one-short?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=map-facts), [Pip asks why](https://flowith.io/community/pip-asks-why-a-3d-short?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=3d-story), [2D history stories](https://flowith.io/community/one-person-one-true-story-2d-history-short?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=history-story), [Fruit drama](https://flowith.io/community/fruit-drama-one-line-one-twist?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=fruit-drama) and [Ball escape](https://flowith.io/community/can-it-escape-100-rings?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=ball-escape). Type one line or paste a whole script, and get the film. The map and Pip templates are narrated with Seed Audio 1.5 on Flowith, paid in credits. History stories and fruit drama call paid image, video and voice models, about 5,500 and 4,900 credits a run, and show the quote first. In the ball escape template only the title changes.
+**One click, no setup.** All five are templates in the Flowith community: [Map facts](https://flowith.io/community/map-facts-one-place-one-short?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=map-facts), [Pip asks why](https://flowith.io/community/pip-asks-why-a-3d-short?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=3d-story), [2D history stories](https://flowith.io/community/one-person-one-true-story-2d-history-short?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=history-story), [Fruit drama](https://flowith.io/community/fruit-drama-one-line-one-twist?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=fruit-drama) and [Ball escape](https://flowith.io/community/can-it-escape-100-rings?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=ball-escape). Type one line or paste a whole script, and get the film. The map and Pip templates are narrated with Seed Audio 1.5 on Flowith, paid in credits. History stories call paid image and voice models, about 2,700 credits a run. Fruit drama also needs a video model, about 4,900. Both show the quote first. In the ball escape template only the title changes.
 
 **With your agent.** Works with Claude Code, Codex and other agents that read skills.
 
@@ -52,14 +52,14 @@ cd skills/map-facts
 python3 make.py 'Tokyo to San Francisco' --out out/pacific
 ```
 
-You need Python 3.11+ and FFmpeg. `3d-story` also needs Blender. `history-story` and `fruit-drama` call paid image, video and voice models through a Flowith login, and show you the price before they spend.
+You need Python 3.11+ and FFmpeg. `3d-story` also needs Blender. `history-story` calls paid image and voice models through a Flowith login, `fruit-drama` a video model too. Both show you the price before they spend.
 
 ## What it costs to run
 
 | Format | Paid model calls |
 |---|---|
 | Map facts, 3D why stories, ball escape | none |
-| History story | about 5,548 credits for a two-language episode |
+| History story | about 2,700 credits for a two-language episode of 14–16 scenes |
 | Fruit drama | about 4,930 credits with Magi-2, or 34,270 with Seedance 2.5 |
 
 These are live Flowith quotes from December 15, 2026. 1 credit is $0.001. Your agent's own usage is extra.
@@ -68,6 +68,7 @@ These are live Flowith quotes from December 15, 2026. 1 credit is $0.001. Your a
 
 - New topics in `map-facts` and `3d-story` are narrated with the online Edge speech service through `edge-tts` by default. Check its terms before commercial use. For the better voice in our samples, run `make.py --plan`, or `--validate` in `3d-story`, generate `voice.txt` with Seed Audio 1.5, and pass the recording with `--take voice.mp3`. Captions are timed to whatever recording you give it. A 41-second Flowith voice-over cost us 160 credits.
 - `map-facts` films with a moving camera over a 3D globe. Set `move`, `zoom`, `pitch` and `heading` per scene to direct it: see [its guide](skills/map-facts/SKILL.md#direct-the-camera). The map sample above was made before this camera and looks flatter than what you will get now.
+- `history-story` uses no video model. Each scene is one drawing, taken apart into layers and animated in code. The sample was remade this way on December 15 from the same story and key frames. It has 21 scenes; a film that size is about 3,200 credits. Turning and walking are beyond this method.
 - The skills ask the agent to research and cite every fact. Check them yourself before you post.
 - To rebuild our films from the original takes, run `python3 get_media.py history-story` (or `fruit-drama`, `3d-story`) first.
 - Label AI-generated videos where the platform asks for it. Keep your characters original.

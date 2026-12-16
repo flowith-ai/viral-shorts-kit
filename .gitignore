@@ -8,6 +8,10 @@ __pycache__/
 skills/**/__pycache__/
 skills/history-story/example/media/
 skills/history-story/example/keys/
+skills/history-story/example/job/*
+!skills/history-story/example/job/story.json
+!skills/history-story/example/job/stage.json
+!skills/history-story/example/job/asr-*.json
 skills/fruit-drama/example/**/raw/
 skills/3d-story/assets/clean.mp4
 skills/3d-story/assets/cuts/

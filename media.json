@@ -107,196 +107,496 @@
  ],
  "history-story": [
   {
-   "path": "skills/history-story/example/keys/K01 · A slippery passenger.png",
-   "asset": "history-story-keys-k01-a-slippery-passenger.png",
+   "path": "skills/history-story/example/job/S01-ice-1.png",
+   "asset": "history-story-layers-s01-ice-1.png",
+   "size": 3828826,
+   "sha256": "c293a9d4e22f50c38c17d975017798bf2508bc516a3190b81f96c46367d63d9d"
+  },
+  {
+   "path": "skills/history-story/example/job/S01-ice.png",
+   "asset": "history-story-layers-s01-ice.png",
+   "size": 3816225,
+   "sha256": "bd287ba83d8edf1ba763fc88dcffd4b041565e3fb258b396cc46451b3ea0837f"
+  },
+  {
+   "path": "skills/history-story/example/job/S01-mitts.png",
+   "asset": "history-story-layers-s01-mitts.png",
+   "size": 3333704,
+   "sha256": "7038e4bf0b28e5488b59ac70891effc6a743675d00b8cae70a03fc27586e40b9"
+  },
+  {
+   "path": "skills/history-story/example/job/S01-plate.png",
+   "asset": "history-story-layers-s01-plate.png",
+   "size": 2184686,
+   "sha256": "f33ac58c2ddb3c4c90fafd36c5668d4cebee7ad80a0f76c54f048667ab6f7747"
+  },
+  {
+   "path": "skills/history-story/example/job/S01-sailor-1.png",
+   "asset": "history-story-layers-s01-sailor-1.png",
+   "size": 6856019,
+   "sha256": "c7e81096ecd2cf19e55696e6423504124a87c71ea2e4b9bd58b5bd31fa144dd4"
+  },
+  {
+   "path": "skills/history-story/example/job/S01-sailor-blink.png",
+   "asset": "history-story-layers-s01-sailor-blink.png",
+   "size": 6803583,
+   "sha256": "fe24f2af9911524e93005c67c7742b6d8f98cb660fe9e471eb7fd785fe307ecc"
+  },
+  {
+   "path": "skills/history-story/example/job/S01-sailor.png",
+   "asset": "history-story-layers-s01-sailor.png",
+   "size": 6751573,
+   "sha256": "0af5ccd55ad5d140c938364ce7f3c2a07886b86f98cb24026cca88aef9e709f7"
+  },
+  {
+   "path": "skills/history-story/example/job/S01.png",
+   "asset": "history-story-layers-s01.png",
    "size": 4428827,
    "sha256": "9d6a7c98fff65e9b0972681182a3d30de479bdea066b94b3db7ecae76951203b"
   },
   {
-   "path": "skills/history-story/example/keys/K02 · The winter harvest.png",
-   "asset": "history-story-keys-k02-the-winter-harvest.png",
-   "size": 4537256,
-   "sha256": "45757e5e58d6a965591bb88488cc7bf455cf26b4d1dad3cf57110180b2f33cb1"
+   "path": "skills/history-story/example/job/S02-net.png",
+   "asset": "history-story-layers-s02-net.png",
+   "size": 3914673,
+   "sha256": "31b1baf5bd14b51b96b50ca1223ffed12c16ed88237d2c7b454c5166bdbac7e0"
   },
   {
-   "path": "skills/history-story/example/keys/K03 · Boston buys a boat.png",
-   "asset": "history-story-keys-k03-boston-buys-a-boat.png",
+   "path": "skills/history-story/example/job/S02-plate.png",
+   "asset": "history-story-layers-s02-plate.png",
+   "size": 2205338,
+   "sha256": "fca5996ff1008dd228be51e27e5fdbe05ccb2108d3efc8b9a52ba774f6b57a91"
+  },
+  {
+   "path": "skills/history-story/example/job/S02-sailor.png",
+   "asset": "history-story-layers-s02-sailor.png",
+   "size": 3066728,
+   "sha256": "1c63cfe7109bc1bbdbd710882c2a06dabeee9610b8ca683149745c599c9984b5"
+  },
+  {
+   "path": "skills/history-story/example/job/S02.png",
+   "asset": "history-story-layers-s02.png",
    "size": 4869006,
    "sha256": "a27429b4071d8329d8ab8f985db2ba6959fef531eb2573d0184bcc215997876b"
   },
   {
-   "path": "skills/history-story/example/keys/K04 · The joke.png",
-   "asset": "history-story-keys-k04-the-joke.png",
-   "size": 4848587,
-   "sha256": "ede86ac433f42b14e4f3c2bca6a691d71e62bd651b21e368c79068c10b8e7d03"
+   "path": "skills/history-story/example/job/S04-ice-1.png",
+   "asset": "history-story-layers-s04-ice-1.png",
+   "size": 2994193,
+   "sha256": "3370fb1e956e714d36b554103ec931527ab43e72edaccd5d903d88c4ace008ad"
   },
   {
-   "path": "skills/history-story/example/keys/K05 · Under a broiling sun.png",
-   "asset": "history-story-keys-k05-under-a-broiling-sun.png",
-   "size": 4298667,
-   "sha256": "f625f26c45f4bd3fa5c55586c7077859e1b4000d79d8b9bd7fcf3ad4adbb9489"
+   "path": "skills/history-story/example/job/S04-ice.png",
+   "asset": "history-story-layers-s04-ice.png",
+   "size": 3013642,
+   "sha256": "1c3cd9290ee8fc23ef2d35ef2f69acb940fb29a6ad381ec9284599aed5780f92"
   },
   {
-   "path": "skills/history-story/example/keys/K06 · Landfall in Martinique.png",
-   "asset": "history-story-keys-k06-landfall-in-martinique.png",
-   "size": 4828345,
-   "sha256": "0c41378200415fd2a9ff7d4e3e3cbf76f4b21910c268626a525f82a25b0e5363"
+   "path": "skills/history-story/example/job/S04-plate.png",
+   "asset": "history-story-layers-s04-plate.png",
+   "size": 2133069,
+   "sha256": "b4acf19c99bcf9ae5f39d355390ec936be0f0e17c7e10b5d454384286238bd5c"
   },
   {
-   "path": "skills/history-story/example/keys/K07 · Where are the buyers.png",
-   "asset": "history-story-keys-k07-where-are-the-buyers.png",
-   "size": 4543660,
-   "sha256": "0efdc3f0a43ae5adc11c0819ea61cbf9eb822d3391881cec930101054a1296b8"
-  },
-  {
-   "path": "skills/history-story/example/keys/K08 · Liquid assets.png",
-   "asset": "history-story-keys-k08-liquid-assets.png",
+   "path": "skills/history-story/example/job/S04.png",
+   "asset": "history-story-layers-s04.png",
    "size": 4300436,
    "sha256": "dc406a6b8825c7277948566d88006fac011bd654978655f3a248f1167db21fd0"
   },
   {
-   "path": "skills/history-story/example/keys/K09 · The price of debt.png",
-   "asset": "history-story-keys-k09-the-price-of-debt.png",
-   "size": 4255106,
-   "sha256": "535b31a223b895a4f6b845bfc7abe460b52ea5ae2cdf8689f91bc5a02d0ab798"
-  },
-  {
-   "path": "skills/history-story/example/keys/K10 · On the house.png",
-   "asset": "history-story-keys-k10-on-the-house.png",
-   "size": 4544544,
-   "sha256": "43f45c90c16e3603654b47fd1049a154afb5681ce9cc28b1b48070b751a25cf9"
-  },
-  {
-   "path": "skills/history-story/example/keys/K11 · First sip.png",
-   "asset": "history-story-keys-k11-first-sip.png",
-   "size": 4989121,
-   "sha256": "79c56b517a1184d28cda2c155e11bf777ce1c3b3ed37a17f54d2d1ebbdd62ef0"
-  },
-  {
-   "path": "skills/history-story/example/keys/K12 · Clink.png",
-   "asset": "history-story-keys-k12-clink.png",
-   "size": 4290207,
-   "sha256": "8f60484e3e36de6a7e08197b7f814cc6b3510734465d56c23acde66f5636cbd7"
-  },
-  {
-   "path": "skills/history-story/example/keys/K13 · A house for winter.png",
-   "asset": "history-story-keys-k13-a-house-for-winter.png",
-   "size": 4723310,
-   "sha256": "7214147cc781ccbc44b774efdd6babb1b27a1c5c2ed46919211c2323ebd96da2"
-  },
-  {
-   "path": "skills/history-story/example/keys/K14 · A sawdust blanket.png",
-   "asset": "history-story-keys-k14-a-sawdust-blanket.png",
-   "size": 4471600,
-   "sha256": "23e44166a6318a4f50750cbe4761f048d79ac5cd5096a6f701b798cfe30909be"
-  },
-  {
-   "path": "skills/history-story/example/keys/K15 · Rounding the Cape.png",
-   "asset": "history-story-keys-k15-rounding-the-cape.png",
-   "size": 4526314,
-   "sha256": "ef6023cd990674599ff6c58badf7df9c17d3b260d22739b0b428c1bae8e9f440"
-  },
-  {
-   "path": "skills/history-story/example/keys/K16 · The Hooghly at dawn.png",
-   "asset": "history-story-keys-k16-the-hooghly-at-dawn.png",
-   "size": 5002411,
-   "sha256": "2522c2b323a64c4d7934a9777870127f27408d764d4810f1222746762d47550d"
-  },
-  {
-   "path": "skills/history-story/example/keys/K17 · The hold is full.png",
-   "asset": "history-story-keys-k17-the-hold-is-full.png",
-   "size": 4680312,
-   "sha256": "7f6ff268cfd5cf17173ca7f76fe32ad8f5f0c445be1ee5decdd2b276be5f964f"
-  },
-  {
-   "path": "skills/history-story/example/keys/K18 · His frozen majesty.png",
-   "asset": "history-story-keys-k18-his-frozen-majesty.png",
-   "size": 4444464,
-   "sha256": "aba087aaa0d9b425314fd4ae05bc8eb5fd3c7494949dbf7cb4f268be774f79e2"
-  },
-  {
-   "path": "skills/history-story/example/keys/K19 · Boston in 1806.png",
-   "asset": "history-story-keys-k19-boston-in-1806.png",
+   "path": "skills/history-story/example/job/S05.png",
+   "asset": "history-story-layers-s05.png",
    "size": 4583972,
    "sha256": "f2c736cf944c9269b8209660eb95481bd63f60563de6db32f2b8fa3fa4152078"
   },
   {
-   "path": "skills/history-story/example/keys/K20 · No takers.png",
-   "asset": "history-story-keys-k20-no-takers.png",
+   "path": "skills/history-story/example/job/S06-haul.png",
+   "asset": "history-story-layers-s06-haul.png",
+   "size": 4552092,
+   "sha256": "b373dd43522571a7e0150f8979b97f84078d6b4adbb8a2d1a01afe1566d69557"
+  },
+  {
+   "path": "skills/history-story/example/job/S06-plate.png",
+   "asset": "history-story-layers-s06-plate.png",
+   "size": 2603806,
+   "sha256": "4918a36616237933430a85779ee9d5ed2e745da4891c7c8625afe9e4767a6df4"
+  },
+  {
+   "path": "skills/history-story/example/job/S06.png",
+   "asset": "history-story-layers-s06.png",
+   "size": 4537256,
+   "sha256": "45757e5e58d6a965591bb88488cc7bf455cf26b4d1dad3cf57110180b2f33cb1"
+  },
+  {
+   "path": "skills/history-story/example/job/S07-back.png",
+   "asset": "history-story-layers-s07-back.png",
+   "size": 4401613,
+   "sha256": "01897da5769b6f2e7c1f80440c1b605351db69769a607561f2dcbad4ca0bb150"
+  },
+  {
+   "path": "skills/history-story/example/job/S07-owner.png",
+   "asset": "history-story-layers-s07-owner.png",
+   "size": 5362856,
+   "sha256": "9b24f17acadc6a89a9f87be0ab334adba6c564bd719648e69549364272417b26"
+  },
+  {
+   "path": "skills/history-story/example/job/S07-plate.png",
+   "asset": "history-story-layers-s07-plate.png",
+   "size": 3146690,
+   "sha256": "fa71a5414ee38299b142ba422c609ab19d6f37475fb712512165d0b92f5da762"
+  },
+  {
+   "path": "skills/history-story/example/job/S07.png",
+   "asset": "history-story-layers-s07.png",
    "size": 4140095,
    "sha256": "c36537795bb2bd1d5f53c5bd333b0bc1640f9cb8a1d20a15e1f5fd5a7d825a26"
   },
   {
-   "path": "skills/history-story/example/keys/K21 · The purchase.png",
-   "asset": "history-story-keys-k21-the-purchase.png",
+   "path": "skills/history-story/example/job/S08-plate.png",
+   "asset": "history-story-layers-s08-plate.png",
+   "size": 2581847,
+   "sha256": "77b72737a463fb4ab7081c7f2910c4875e81debaf98da33a22d612ade78828c4"
+  },
+  {
+   "path": "skills/history-story/example/job/S08-ship.png",
+   "asset": "history-story-layers-s08-ship.png",
+   "size": 3160023,
+   "sha256": "dee3e986349d3c28db60eb04a540f579e19a3054ad94cd59d0db3b9bfb91f8a2"
+  },
+  {
+   "path": "skills/history-story/example/job/S08.png",
+   "asset": "history-story-layers-s08.png",
    "size": 4363989,
    "sha256": "c7bd0f8a33467defa536a3b067732b98bb7bb8d8b793da698b35c96d0de10a27"
   },
   {
-   "path": "skills/history-story/example/media/A · Buy the ship.mp4",
-   "asset": "history-story-media-a-buy-the-ship.mp4",
-   "size": 35510615,
-   "sha256": "68957aa0087fe6de52ab2c8e3000a3b0b0a9e842404657c88a230b4372a4d22c"
+   "path": "skills/history-story/example/job/S09-lady.png",
+   "asset": "history-story-layers-s09-lady.png",
+   "size": 5587244,
+   "sha256": "16c8328b72d15b9a1813ad5e5cff25d45ab4bf989cf26629a925bc94182eeb0b"
   },
   {
-   "path": "skills/history-story/example/media/B · The wrong punch line.mp4",
-   "asset": "history-story-media-b-the-wrong-punch-line.mp4",
-   "size": 23348448,
-   "sha256": "ebe1268ca9dc96535d4bb88e707d6d91e042192823b2c3d1724edc51d818cbe6"
+   "path": "skills/history-story/example/job/S09-men.png",
+   "asset": "history-story-layers-s09-men.png",
+   "size": 6301143,
+   "sha256": "0cd896124d2d8db6ccf26d4b8beb2ac16ddcf3378895ada57a1fd4cfd2d60fd0"
   },
   {
-   "path": "skills/history-story/example/media/C · The disappearing act.mp4",
-   "asset": "history-story-media-c-the-disappearing-act.mp4",
-   "size": 20950641,
-   "sha256": "20ec64b9363d1fe4a0e60db135e02ffd02e585fc44dbb070646f34f1c2767a94"
+   "path": "skills/history-story/example/job/S09-plate.png",
+   "asset": "history-story-layers-s09-plate.png",
+   "size": 3396434,
+   "sha256": "50feb035b0339f9a01f2f1ba41a155d67929a0aa770d21c5550348185a21bc75"
   },
   {
-   "path": "skills/history-story/example/media/D · Try going back to warm.mp4",
-   "asset": "history-story-media-d-try-going-back-to-warm.mp4",
-   "size": 20861191,
-   "sha256": "ce5639c419f45ae8c131a8964824c6fbcb65b5ab5d77b893e97befd9707a1601"
+   "path": "skills/history-story/example/job/S09.png",
+   "asset": "history-story-layers-s09.png",
+   "size": 4848587,
+   "sha256": "ede86ac433f42b14e4f3c2bca6a691d71e62bd651b21e368c79068c10b8e7d03"
   },
   {
-   "path": "skills/history-story/example/media/E · Ship a winter.mp4",
-   "asset": "history-story-media-e-ship-a-winter.mp4",
-   "size": 28232131,
-   "sha256": "dfcdc4459c0777ef28c9235c752b97b821a920764cb1e58f1c37cc67442e70ec"
+   "path": "skills/history-story/example/job/S10-ice.png",
+   "asset": "history-story-layers-s10-ice.png",
+   "size": 4080633,
+   "sha256": "eafc178565ed3b36321dc4ca374165e6ee63e914906f24bd794de60fe3e6f1ed"
   },
   {
-   "path": "skills/history-story/example/media/F · By the glass.mp4",
-   "asset": "history-story-media-f-by-the-glass.mp4",
-   "size": 21624737,
-   "sha256": "26d2f2228181ac2a996a2af78cecb66bd34d5613164ed26212cbfa3d57d32c1e"
+   "path": "skills/history-story/example/job/S10-plate.png",
+   "asset": "history-story-layers-s10-plate.png",
+   "size": 2756785,
+   "sha256": "6fd3d40244b3fe0f7021bbe3a0277452f6c2b8e7802573053ef907d5de20002e"
   },
   {
-   "path": "skills/history-story/example/media/G · The Boston gamble.mp4",
-   "asset": "history-story-media-g-the-boston-gamble.mp4",
-   "size": 20821701,
-   "sha256": "54a021ba5660b71772aeccb5f83afb2afcf65cc51764215f52c1e82096c44776"
+   "path": "skills/history-story/example/job/S10.png",
+   "asset": "history-story-layers-s10.png",
+   "size": 4298667,
+   "sha256": "f625f26c45f4bd3fa5c55586c7077859e1b4000d79d8b9bd7fcf3ad4adbb9489"
   },
   {
-   "path": "skills/history-story/example/media/Master EN · He melts.mp3",
-   "asset": "history-story-media-master-en-he-melts.mp3",
+   "path": "skills/history-story/example/job/S11-plate.png",
+   "asset": "history-story-layers-s11-plate.png",
+   "size": 3122862,
+   "sha256": "55db937e3ba7f0bb3480b4393131445c792ddf2ad302992000e9158770aa04e5"
+  },
+  {
+   "path": "skills/history-story/example/job/S11-sailor.png",
+   "asset": "history-story-layers-s11-sailor.png",
+   "size": 6312119,
+   "sha256": "4d2c7af052ef0c2f24cdd531cae627517377a27e63c8445fb1b4e671307d0c4d"
+  },
+  {
+   "path": "skills/history-story/example/job/S11.png",
+   "asset": "history-story-layers-s11.png",
+   "size": 4828345,
+   "sha256": "0c41378200415fd2a9ff7d4e3e3cbf76f4b21910c268626a525f82a25b0e5363"
+  },
+  {
+   "path": "skills/history-story/example/job/S12-cart.png",
+   "asset": "history-story-layers-s12-cart.png",
+   "size": 3235039,
+   "sha256": "a34ed27a6f90cba800ea4b0fe179f524f0573e8dfbd07da95da3c56059c8b25e"
+  },
+  {
+   "path": "skills/history-story/example/job/S12-couple.png",
+   "asset": "history-story-layers-s12-couple.png",
+   "size": 610193,
+   "sha256": "9aaa98e2f8aef0f2c1bd9ff5d9660ba60c59ab22c2722033f33731cd4366ddfa"
+  },
+  {
+   "path": "skills/history-story/example/job/S12-plate.png",
+   "asset": "history-story-layers-s12-plate.png",
+   "size": 2622180,
+   "sha256": "85a6e3caf5411eefeb07cdb9a3c09e54386be7207eef44de47c454f8f915798a"
+  },
+  {
+   "path": "skills/history-story/example/job/S12-sailor.png",
+   "asset": "history-story-layers-s12-sailor.png",
+   "size": 636786,
+   "sha256": "f9539c41c8239f5ef114199a10bf56a22e4d00bbe5db500362bf433fd008e54b"
+  },
+  {
+   "path": "skills/history-story/example/job/S12.png",
+   "asset": "history-story-layers-s12.png",
+   "size": 4543660,
+   "sha256": "0efdc3f0a43ae5adc11c0819ea61cbf9eb822d3391881cec930101054a1296b8"
+  },
+  {
+   "path": "skills/history-story/example/job/S14-gate.png",
+   "asset": "history-story-layers-s14-gate.png",
+   "size": 4580150,
+   "sha256": "b39216cac37f55829e4e3ba453cd74944420c9c85410e6cb64e37ccf3c67c8f0"
+  },
+  {
+   "path": "skills/history-story/example/job/S14-plate.png",
+   "asset": "history-story-layers-s14-plate.png",
+   "size": 2668403,
+   "sha256": "ab685225afd17ab710efdafea357918344d61643eac492d2f3209fa945fb5ccf"
+  },
+  {
+   "path": "skills/history-story/example/job/S14.png",
+   "asset": "history-story-layers-s14.png",
+   "size": 4255106,
+   "sha256": "535b31a223b895a4f6b845bfc7abe460b52ea5ae2cdf8689f91bc5a02d0ab798"
+  },
+  {
+   "path": "skills/history-story/example/job/S16-barman.png",
+   "asset": "history-story-layers-s16-barman.png",
+   "size": 3692903,
+   "sha256": "bf8c30b0fb283a9e619d7048a46f1df477eba9a15bec70373072efbe15892abe"
+  },
+  {
+   "path": "skills/history-story/example/job/S16-plate.png",
+   "asset": "history-story-layers-s16-plate.png",
+   "size": 2766866,
+   "sha256": "9f908361f00b8ae8e93f20ec44454a61dde0f86fd3466b8eeb2409f6a340cfaa"
+  },
+  {
+   "path": "skills/history-story/example/job/S16-sailor.png",
+   "asset": "history-story-layers-s16-sailor.png",
+   "size": 4247252,
+   "sha256": "5eacace0246918d1339b2b2f8fe8492f33aff6d324de234dae701246ffcb5086"
+  },
+  {
+   "path": "skills/history-story/example/job/S16.png",
+   "asset": "history-story-layers-s16.png",
+   "size": 4544544,
+   "sha256": "43f45c90c16e3603654b47fd1049a154afb5681ce9cc28b1b48070b751a25cf9"
+  },
+  {
+   "path": "skills/history-story/example/job/S17-ice.png",
+   "asset": "history-story-layers-s17-ice.png",
+   "size": 660366,
+   "sha256": "72b68be0a43b0a67723accf107e43cbfe68168634f5b7d4c2c1ac1c027474167"
+  },
+  {
+   "path": "skills/history-story/example/job/S17-plate.png",
+   "asset": "history-story-layers-s17-plate.png",
+   "size": 2504952,
+   "sha256": "b55d1df0d4ba9f5d11f3150e0570a5b46623a3c690167f0a33625daf9e519345"
+  },
+  {
+   "path": "skills/history-story/example/job/S17-splash.png",
+   "asset": "history-story-layers-s17-splash.png",
+   "size": 2864224,
+   "sha256": "36801c0ece2e4415d2b00a6b42259d070e38d6f8cc843938df55177a84091e8a"
+  },
+  {
+   "path": "skills/history-story/example/job/S17.png",
+   "asset": "history-story-layers-s17.png",
+   "size": 4290207,
+   "sha256": "8f60484e3e36de6a7e08197b7f814cc6b3510734465d56c23acde66f5636cbd7"
+  },
+  {
+   "path": "skills/history-story/example/job/S18-plate.png",
+   "asset": "history-story-layers-s18-plate.png",
+   "size": 3241362,
+   "sha256": "b6211db2c19147d332e4486dffe8123c914d9ba6c45e9c1dea90f0e7c7af5db0"
+  },
+  {
+   "path": "skills/history-story/example/job/S18-woman-1.png",
+   "asset": "history-story-layers-s18-woman-1.png",
+   "size": 7171762,
+   "sha256": "d6a053e7de7b2736b30ad472f1f29b4eada877238f2f8c2bf84eb5317566cfee"
+  },
+  {
+   "path": "skills/history-story/example/job/S18-woman.png",
+   "asset": "history-story-layers-s18-woman.png",
+   "size": 7069711,
+   "sha256": "5717c10844865f8ae543a453c37da026003c97f0222cea06abb228c76d517caf"
+  },
+  {
+   "path": "skills/history-story/example/job/S18.png",
+   "asset": "history-story-layers-s18.png",
+   "size": 4989121,
+   "sha256": "79c56b517a1184d28cda2c155e11bf777ce1c3b3ed37a17f54d2d1ebbdd62ef0"
+  },
+  {
+   "path": "skills/history-story/example/job/S19-plate.png",
+   "asset": "history-story-layers-s19-plate.png",
+   "size": 2731446,
+   "sha256": "46e380a4df470ab9e30c0866dc489adb8658a665a6fa6f29e75df3e7e411ba8c"
+  },
+  {
+   "path": "skills/history-story/example/job/S19-team.png",
+   "asset": "history-story-layers-s19-team.png",
+   "size": 4391383,
+   "sha256": "cde6ce110f567b4b3d8c9296775239fedbf9b438ab0bdf69bbd588940fb8e9cf"
+  },
+  {
+   "path": "skills/history-story/example/job/S19.png",
+   "asset": "history-story-layers-s19.png",
+   "size": 4723310,
+   "sha256": "7214147cc781ccbc44b774efdd6babb1b27a1c5c2ed46919211c2323ebd96da2"
+  },
+  {
+   "path": "skills/history-story/example/job/S20-hand.png",
+   "asset": "history-story-layers-s20-hand.png",
+   "size": 3193303,
+   "sha256": "8198615cd04d95739f06de7fb74a14adf90df5b1604651c8b71d392e4962a355"
+  },
+  {
+   "path": "skills/history-story/example/job/S20-heap.png",
+   "asset": "history-story-layers-s20-heap.png",
+   "size": 5441477,
+   "sha256": "2ee6d1c9cbc0ad7d75b8ce31190b3e06ce7fcd52aa2b1a512ac9985ab92950fe"
+  },
+  {
+   "path": "skills/history-story/example/job/S20-ice-1.png",
+   "asset": "history-story-layers-s20-ice-1.png",
+   "size": 3508595,
+   "sha256": "ca9de2f6c90e589cb6714d96e19555a853970f31021bc13041720792aead23c3"
+  },
+  {
+   "path": "skills/history-story/example/job/S20-ice.png",
+   "asset": "history-story-layers-s20-ice.png",
+   "size": 3464886,
+   "sha256": "402b5b0711b60761a5f72379c021da4e7f62284c31a9d38241710cc5dd675bf4"
+  },
+  {
+   "path": "skills/history-story/example/job/S20-plate.png",
+   "asset": "history-story-layers-s20-plate.png",
+   "size": 2687042,
+   "sha256": "95667cd0901e4deb39851d5645d2714c30eb0bfc581db23ba28fa6675f253200"
+  },
+  {
+   "path": "skills/history-story/example/job/S20.png",
+   "asset": "history-story-layers-s20.png",
+   "size": 4471600,
+   "sha256": "23e44166a6318a4f50750cbe4761f048d79ac5cd5096a6f701b798cfe30909be"
+  },
+  {
+   "path": "skills/history-story/example/job/S21-plate.png",
+   "asset": "history-story-layers-s21-plate.png",
+   "size": 2492653,
+   "sha256": "fa9894916e450f882a5203091cef457455cf759130c56d3527aa9ff257630b50"
+  },
+  {
+   "path": "skills/history-story/example/job/S21-ship.png",
+   "asset": "history-story-layers-s21-ship.png",
+   "size": 3608352,
+   "sha256": "5f38c03cc12f35e4e9dd329a7470e88a8ef6fecef66fca96e364d9a6649ae4d2"
+  },
+  {
+   "path": "skills/history-story/example/job/S21-waves.png",
+   "asset": "history-story-layers-s21-waves.png",
+   "size": 4938575,
+   "sha256": "aec1e1e47a47d1cb71e629052c5338ff9402da8d3c7dda21e6cb149187a7976c"
+  },
+  {
+   "path": "skills/history-story/example/job/S21.png",
+   "asset": "history-story-layers-s21.png",
+   "size": 4526314,
+   "sha256": "ef6023cd990674599ff6c58badf7df9c17d3b260d22739b0b428c1bae8e9f440"
+  },
+  {
+   "path": "skills/history-story/example/job/S22-plate.png",
+   "asset": "history-story-layers-s22-plate.png",
+   "size": 2852200,
+   "sha256": "6815e6694dd2bef6638c747cf78cdc1b5162ac161b2a4c3bbbc453aab053aa23"
+  },
+  {
+   "path": "skills/history-story/example/job/S22-sailor.png",
+   "asset": "history-story-layers-s22-sailor.png",
+   "size": 4956150,
+   "sha256": "44ad49b305a08a42ad24a4ce2344ab5ecea294d0b20c1e9cbd174253ac5c2ea1"
+  },
+  {
+   "path": "skills/history-story/example/job/S22.png",
+   "asset": "history-story-layers-s22.png",
+   "size": 5002411,
+   "sha256": "2522c2b323a64c4d7934a9777870127f27408d764d4810f1222746762d47550d"
+  },
+  {
+   "path": "skills/history-story/example/job/S24-ice.png",
+   "asset": "history-story-layers-s24-ice.png",
+   "size": 3177764,
+   "sha256": "18083ae34ad51b08580c3aef45d92a7c880f20bc13a1734d4c95217f8d1bb966"
+  },
+  {
+   "path": "skills/history-story/example/job/S24-plate.png",
+   "asset": "history-story-layers-s24-plate.png",
+   "size": 2820899,
+   "sha256": "6d6dfe7b3e57d60f86f522ea674e7ba2be27e675ff3eff5f5bd9c2e8bdcd90df"
+  },
+  {
+   "path": "skills/history-story/example/job/S24.png",
+   "asset": "history-story-layers-s24.png",
+   "size": 4680312,
+   "sha256": "7f6ff268cfd5cf17173ca7f76fe32ad8f5f0c445be1ee5decdd2b276be5f964f"
+  },
+  {
+   "path": "skills/history-story/example/job/S25-crown.png",
+   "asset": "history-story-layers-s25-crown.png",
+   "size": 598998,
+   "sha256": "2c34b7ae0a0ab6c5e2bfff3715001073ee14781daf5c82bb231fd8db3df719ee"
+  },
+  {
+   "path": "skills/history-story/example/job/S25-plate.png",
+   "asset": "history-story-layers-s25-plate.png",
+   "size": 3080337,
+   "sha256": "2b3dcf03ecee81db4d6c529901737a549b54d0e0368f17746d5d2679e7b8d0a4"
+  },
+  {
+   "path": "skills/history-story/example/job/S25-sailor.png",
+   "asset": "history-story-layers-s25-sailor.png",
+   "size": 6004019,
+   "sha256": "7c2ecea334bdc1abb7131b526e662282ba61927ad8e01fabacd7028e77eb0b5e"
+  },
+  {
+   "path": "skills/history-story/example/job/S25.png",
+   "asset": "history-story-layers-s25.png",
+   "size": 4444464,
+   "sha256": "aba087aaa0d9b425314fd4ae05bc8eb5fd3c7494949dbf7cb4f268be774f79e2"
+  },
+  {
+   "path": "skills/history-story/example/job/voice-en.mp3",
+   "asset": "history-story-layers-voice-en.mp3",
    "size": 1264624,
    "sha256": "0821c4f1dc21d2c1d35d633b65eceb081c56baff5dfa34f1a6e56d6cd4c47a9b"
   },
   {
-   "path": "skills/history-story/example/media/Master ZH · 一杯冬天.mp3",
-   "asset": "history-story-media-master-zh-zh.mp3",
+   "path": "skills/history-story/example/job/voice-zh.mp3",
+   "asset": "history-story-layers-voice-zh.mp3",
    "size": 1537551,
    "sha256": "8d483786120138946eaa7da5f6fe257b3d9d8365c5ab8e5102dd3bc811a6bd63"
-  },
-  {
-   "path": "skills/history-story/example/media/Score · Small hours on the wharf.mp3",
-   "asset": "history-story-media-score-small-hours-on-the-wharf.mp3",
-   "size": 1422195,
-   "sha256": "4860d7e5ee8c2f3d46c5c99863f3aa9d8eff09865462592c65989bb1fa866183"
-  },
-  {
-   "path": "skills/history-story/example/media/route.mp4",
-   "asset": "history-story-media-route.mp4",
-   "size": 3872615,
-   "sha256": "65c6e0df392d4556c0faabd551a378d58dc28ef4188813b1142ab1b4e4185836"
   }
  ]
 }

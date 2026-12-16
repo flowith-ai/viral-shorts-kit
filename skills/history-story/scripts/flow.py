@@ -2,8 +2,13 @@
 import concurrent.futures as cf, pathlib, json, os, subprocess as sp, time, urllib.request, threading
 from urllib.parse import urlsplit
 from plan import ROOT,load,save
-from assemble import check_key
 from render import probe
+from PIL import Image
+
+def check_key(path):
+    with Image.open(path) as im:
+        if min(im.size)<400 or abs(im.width/im.height-9/16)>.05:raise ValueError('Expected a full-bleed vertical drawing: '+path.name)
+        im.verify()
 
 class Refused(RuntimeError): pass
 class Failed(RuntimeError): pass
@@ -19,7 +24,10 @@ class Flow:
         if self.budget:command.extend(['--budget',self.budget])
         command.extend(['call',tool,'-'])
         r=sp.run(command,input=json.dumps(args),text=True,capture_output=True,timeout=170)
-        try:j=json.loads(r.stdout);res=j['answer'];assert isinstance(res,dict)
+        try:
+            j=json.loads(r.stdout);res=j['answer']
+            if isinstance(res,str):raise Refused(f'{tool}: {res[:400]}')
+            assert isinstance(res,dict)
         except (ValueError,KeyError,AssertionError):raise Refused(f'{tool}: no structured response. Verify Flowith sign-in; if a paid call timed out, check the card before resending.')
         if r.returncode or j.get('isError') or res.get('status') in ('needs_budget','over_budget','needs_top_up','needs_approval','not_started','refused','needs_canvas','error'):
             raise Refused(f'{tool}: '+str(res.get('message') or res.get('next') or res.get('status') or 'tool refused'))
@@ -33,14 +41,15 @@ def quote_args(calls):
             if k in a and (k!='prompt' or c['kind']=='audio'):s[k]=a[k]
         if c['kind']=='audio':s['audioKind']='voiceover'
         if c['take']:s['references']=len(c['take'])
-        steps.append(s)
+        same=next((q for q in steps if c['kind']=='image' and {k:v for k,v in q.items() if k not in('label','count')}=={k:v for k,v in s.items() if k!='label'}),None)
+        if same:same['count']+=1
+        else:steps.append(dict(s,count=1) if c['kind']=='image' else s)
     return steps
 
 def check_media(path,kind):
     if kind=='image':check_key(path);return
     p=probe(path);s=next(x for x in p['streams'] if x['codec_type']==kind)
     seconds=float(p['format']['duration'])
-    if kind=='video' and not (s['height']>=400 and abs(s['width']/s['height']-9/16)<.05 and 13<seconds<17):raise ValueError('Not a vertical 15 s video')
     if kind=='audio' and seconds<10:raise ValueError('Narration asset too short')
 
 def download(url,out):
@@ -54,7 +63,7 @@ def download(url,out):
             if size>60_000_000:raise ValueError('Asset exceeds 60 MB; use a compressed local copy')
             f.write(buf)
 
-def generate(job,adapter,calls,max_credits=None,yes=False,allow_stills=True):
+def generate(job,adapter,calls,max_credits=None,yes=False,allow_missing=True):
     ledger=job/'media-state.json';state=load(ledger) if ledger.exists() else {};mutex=threading.Lock()
     def record(k,**kw):
         with mutex:
@@ -77,7 +86,7 @@ def generate(job,adapter,calls,max_credits=None,yes=False,allow_stills=True):
         if c['take']:
             try:args['sources' if c['kind']=='image' else 'references']=[state[x]['card'] for x in c['take']]
             except KeyError as ex:raise Refused('Missing Flowith card reference for '+str(ex)+' — retain media-state.json or use native stages.') from ex
-        if existing and existing.get('status')=='failed':raise Failed(k+' previously failed; keep its keyframe for fallback or supply replacement media')
+        if existing and existing.get('status')=='failed':raise Failed(k+' previously failed; the scene can do without it, or put a replacement in the job folder')
         url=existing.get('url');task=existing.get('task');res={}
         if not (url or task):
             if existing.get('status')=='submitting':raise Refused(k+' submission uncertain. Check its titled card before clearing this ledger entry.')
@@ -104,12 +113,17 @@ def generate(job,adapter,calls,max_credits=None,yes=False,allow_stills=True):
         except Exception as ex:
             tmp.unlink(missing_ok=True);record(k,status='failed',reason=str(ex));raise Failed(k+': decoded media invalid') from ex
         tmp.replace(file);record(k,status='saved');print('Saved',file.name,flush=True)
-    one(calls[0])
-    with cf.ThreadPoolExecutor(max_workers=4) as pool:
-        list(pool.map(one,calls[1:14]));videos=list(zip(calls[14:],(pool.submit(one,c) for c in calls[14:])))
-        for req,f in videos:
-            try:f.result()
-            except Failed as ex:
-                if not allow_stills:raise
-                print(ex,'; assembly will use the approved drawings.')
+    # Drawings wait for the one they are made from: key frame → its layers → their other expressions.
+    need={c['key']:c['take'] for c in calls};done=set();left={c['key']:c for c in calls}
+    with cf.ThreadPoolExecutor(max_workers=6) as pool:
+        running={}
+        while left or running:
+            for k in [k for k in left if set(need[k])<=done]:running[pool.submit(one,left.pop(k))]=k
+            if not running:break
+            for f in cf.wait(running,return_when=cf.FIRST_COMPLETED).done:
+                k=running.pop(f)
+                try:f.result();done.add(k)
+                except Failed as ex:
+                    if not allow_missing or k in ('en','zh') or '-' not in k:raise
+                    print(ex,'; the edit will do without it.')
     save(job/'receipt.json',{'estimated_before':load(job/'quote.json').get('total') if (job/'quote.json').exists() else None,'asset_charges':{k:x.get('credits') for k,x in state.items() if x.get('credits') is not None}})

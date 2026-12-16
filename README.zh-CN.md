@@ -19,7 +19,7 @@
 |---|---|---|---|---|
 | 01 [地图冷知识](skills/map-facts/SKILL.md) | 一个地方、两座城市或一个地理问题 | 带旁白的卫星地图短片，40–75 秒 | 纯代码，NASA 和 Natural Earth 地图 | GeoGlobeTales：我们查到的 120 条 Shorts 共 11 亿播放 |
 | 02 [3D 讲为什么](skills/3d-story/SKILL.md) | 一个生活里的「为什么」 | 把它讲明白的 Blender 动画，45–60 秒 | Blender、代码 | Zack D. Films：2,930 万订阅 |
-| 03 [2D 历史小人物](skills/history-story/SKILL.md) | 一个历史人物的名字 | 有出处的插画真实故事，60–90 秒 | 生图模型、15 秒视频模型、代码 | Zelva：21 条，四周 1,354 万播放 |
+| 03 [2D 历史小人物](skills/history-story/SKILL.md) | 一个历史人物的名字 | 有出处的插画真实故事，60–90 秒 | 生图模型、代码做的分层动画 | Zelva：21 条，四周 1,354 万播放 |
 | 04 [AI 水果短剧](skills/fruit-drama/SKILL.md) | 一句剧情 | 会说话、有反转的一集，约 60 秒 | 生图模型、15 秒视频模型、代码 | Fruit Love Island：媒体报道约 3 亿播放（2026 年 3 月） |
 | 05 [弹球逃脱](skills/ball-escape/SKILL.md) | 标题、配色、旋律、种子 | 碰撞声连成一段旋律的循环短片，51 秒 | 纯代码 | Shorts 上的常青格式 |
 
@@ -27,7 +27,7 @@
 
 ## 怎么用
 
-**一键做同款，不用装东西。** 五种都有 Flowith 社区模板：[地图冷知识](https://flowith.io/community/map-facts-one-place-one-short?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=map-facts-zh)、[小橘子问为什么](https://flowith.io/community/pip-asks-why-a-3d-short?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=3d-story-zh)、[一人一事](https://flowith.io/community/one-person-one-true-story-2d-history-short?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=history-story-zh)、[水果短剧](https://flowith.io/community/fruit-drama-one-line-one-twist?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=fruit-drama-zh)、[小球能逃出 100 层圆环吗](https://flowith.io/community/can-it-escape-100-rings?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=ball-escape-zh)。填一句话或者贴整段脚本就出片。地图和小橘子两个模板用 Flowith 的 Seed Audio 1.5 配音，收积分。历史小人物和水果短剧要调用付费的生图、视频和配音模型，做一次约 5,500 和 4,900 积分，开始前先给你看报价。弹球模板只能换标题。
+**一键做同款，不用装东西。** 五种都有 Flowith 社区模板：[地图冷知识](https://flowith.io/community/map-facts-one-place-one-short?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=map-facts-zh)、[小橘子问为什么](https://flowith.io/community/pip-asks-why-a-3d-short?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=3d-story-zh)、[一人一事](https://flowith.io/community/one-person-one-true-story-2d-history-short?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=history-story-zh)、[水果短剧](https://flowith.io/community/fruit-drama-one-line-one-twist?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=fruit-drama-zh)、[小球能逃出 100 层圆环吗](https://flowith.io/community/can-it-escape-100-rings?utm_source=github&utm_medium=readme&utm_campaign=viral-shorts-kit&utm_content=ball-escape-zh)。填一句话或者贴整段脚本就出片。地图和小橘子两个模板用 Flowith 的 Seed Audio 1.5 配音，收积分。历史小人物要调用付费的生图和配音模型，做一次约 2,700 积分；水果短剧还要用视频模型，约 4,900 积分。开始前都会先给你看报价。弹球模板只能换标题。
 
 **装进你的 Agent。** Claude Code、Codex 和其他支持 skill 的 Agent 都能用。
 
@@ -52,14 +52,14 @@ cd skills/map-facts
 python3 make.py 'Tokyo to San Francisco' --out out/pacific
 ```
 
-需要 Python 3.11+ 和 FFmpeg。`3d-story` 还要装 Blender。`history-story` 和 `fruit-drama` 会登录 Flowith 调用付费的生图、视频和配音模型，花钱前会先给你看报价。
+需要 Python 3.11+ 和 FFmpeg。`3d-story` 还要装 Blender。`history-story` 会登录 Flowith 调用付费的生图和配音模型，`fruit-drama` 还要用视频模型，花钱前都会先给你看报价。
 
 ## 要花多少钱
 
 | 格式 | 付费模型调用 |
 |---|---|
 | 地图冷知识、3D 讲为什么、弹球逃脱 | 没有 |
-| 2D 历史小人物 | 中英两版一集约 5,548 积分 |
+| 2D 历史小人物 | 14–16 个场景，中英两版一集约 2,700 积分 |
 | AI 水果短剧 | 用 Magi-2 约 4,930 积分，用 Seedance 2.5 约 34,270 积分 |
 
 以上是 2026 年 12 月 15 日 Flowith 的实时报价，1 积分 = $0.001。Agent 自己的用量另算。
@@ -68,6 +68,7 @@ python3 make.py 'Tokyo to San Francisco' --out out/pacific
 
 - `map-facts` 和 `3d-story` 做新题目时，旁白默认用 `edge-tts` 调用在线的 Edge 语音服务，商用前请看一下它的条款。想要样片那样的声音：先跑 `make.py --plan`（`3d-story` 用 `--validate`），拿生成的 `voice.txt` 去用 Seed Audio 1.5 配音，再用 `--take voice.mp3` 传回来。字幕会按你给的录音对时间。我们在 Flowith 上配一段 41 秒的旁白花了 160 积分。
 - `map-facts` 是用一台会动的镜头拍一颗 3D 地球。每个分镜都能写 `move`、`zoom`、`pitch`、`heading` 来指挥镜头，见[用法](skills/map-facts/SKILL.md#direct-the-camera)。上面的地图样片是这套镜头之前做的，比你现在做出来的要平。
+- `history-story` 没用视频模型：每个场景先画成一张画，拆成层，再用代码动起来。样片在 12 月 15 日用这套做法重做过，故事和分镜不变，一共 21 个场景，照这个规模做约 3,200 积分。转身、走路这类动作它做不了。
 - skill 会要求 Agent 查证并注明每个事实的出处。发布前请自己再核对一遍。
 - 想用原始素材重新渲染我们的样片，先运行 `python3 get_media.py history-story`（或 `fruit-drama`、`3d-story`）。
 - 平台要求标注 AI 生成时请标注。角色请用原创的。
