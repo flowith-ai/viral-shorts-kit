@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Viral Shorts Kit · free drops by Flowith</title>
-<meta name="description" content="The faceless Shorts formats pulling millions of views, open-sourced: the agent skill, every prompt and the code that renders each video. No repost, no follow, no email.">
+<meta name="description" content="The faceless Shorts formats pulling millions of views, open-sourced: the agent skill, every prompt and the code that renders each video. No email, no signup.">
 <meta property="og:title" content="Viral Shorts Kit · free drops by Flowith">
-<meta property="og:description" content="The Shorts formats pulling millions of views, open-sourced. Skill + prompts + render code. No repost, no email.">
+<meta property="og:description" content="The Shorts formats pulling millions of views, open-sourced. Skill + prompts + render code. No email, no signup.">
 <meta property="og:image" content="https://flowith-ai.github.io/viral-shorts-kit/media/social.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <style>
@@ -55,7 +55,21 @@ footer a{text-decoration:underline;text-underline-offset:3px}
 .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);opacity:0;transition:.25s;background:#fff;color:#09090C;padding:12px 18px;border-radius:12px;font-weight:600;font-size:14px}
 .toast.on{opacity:1;transform:translateX(-50%)}
 @media(max-width:480px){.code{font-size:12px;padding:0 14px;white-space:nowrap}.code em{display:none}}
-  .f{scroll-margin:24px}.f.hit{outline:2px solid rgba(255,255,255,.55);outline-offset:4px}
+  .gate{max-width:620px;margin:38px auto 0;text-align:left}
+  .steps{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;font-size:15px;color:var(--mute);margin-bottom:14px}
+  .steps b{color:var(--fg);font-weight:600}.steps i{display:inline-flex;align-items:center;gap:7px;font-style:normal;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 13px;color:var(--fg);font-weight:600;font-size:14px}
+  .steps svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .paste{display:flex;gap:8px;padding:7px;border:1px solid rgba(255,255,255,.18);border-radius:20px;background:rgba(255,255,255,.06);transition:border-color .2s,box-shadow .2s}
+  .paste:focus-within{border-color:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.10)}
+  .paste input{flex:1;min-width:0;background:none;border:0;outline:0;color:var(--fg);font:500 16px Inter,"PingFang SC",sans-serif;padding:0 14px;height:52px}
+  .paste input::placeholder{color:rgba(255,255,255,.32)}.paste .btn{height:52px}
+  .paste.ok{border-color:#B6FF3B}.paste.bad{border-color:#FF5C7A}
+  .msg{min-height:22px;margin-top:12px;text-align:center;font-size:14px;color:var(--mute)}.msg.bad{color:#FF8FA3}.msg.ok{color:#B6FF3B}
+  .open{text-align:center;font-size:13px;color:rgba(255,255,255,.4);margin-top:6px}.open a{text-decoration:underline;text-underline-offset:3px}
+  .lock{width:100%;justify-content:center;height:44px;font-size:14px;border-radius:12px;color:var(--mute)}
+  .cmd{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:12px;padding:0 14px;height:44px;color:var(--fg);font:12px GM,monospace;cursor:pointer}.cmd span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.cmd em{font:600 12px Inter,sans-serif;color:var(--mute);white-space:nowrap}
+  @media(max-width:480px){.hero{padding-top:52px}.gate{margin-top:30px}.steps{gap:6px;font-size:14px}.steps>span:first-child{flex-basis:100%;text-align:center}.msg{font-size:13px}}
+  .f{scroll-margin:24px}.f.hit{outline:2px solid #B6FF3B;outline-offset:4px}
 </style>
 </head>
 <body>
@@ -66,13 +80,14 @@ footer a{text-decoration:underline;text-underline-offset:3px}
   </div>
 
   <section class="hero">
-    <h1 data-t="h1">No repost. No follow.<br><span>Just the files.</span></h1>
-    <p class="sub" data-t="sub">The faceless Shorts formats pulling <b>millions of views</b>, open-sourced. Each one comes with the agent skill, every prompt and the code that renders the video. Every sample below was made by Codex on a Flowith canvas from one written brief.</p>
-    <div class="cta">
-      <button class="btn pri code" id="copy">npx skills add flowith-ai/viral-shorts-kit<em data-t="copy">Copy</em></button>
-      <a class="btn" data-t="gh" href="https://github.com/flowith-ai/viral-shorts-kit">Get everything on GitHub ↗</a>
-    </div>
-    <p class="note" data-t="note">Works with Claude Code, Codex and other agents that read skills.</p>
+    <h1 data-t="h1">Copy the post link.<br><span>Open the kit.</span></h1>
+    <p class="sub" data-t="sub">Each post opens one Shorts format: the agent skill, every prompt, the code and a finished film. <b>Free.</b></p>
+    <form class="gate" id="gate" novalidate>
+      <div class="steps"><span data-t="step">Back in your X feed, on the post:</span><i><svg viewBox="0 0 24 24"><path d="M12 15V4M8 8l4-4 4 4M5 13v6h14v-6"/></svg><span data-t="share">Share</span></i><span>→</span><i><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></svg><span data-t="clink">Copy link</span></i></div>
+      <div class="paste" id="box"><input id="link" type="url" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="https://x.com/…/status/…" aria-label="X post link"><button class="btn pri" id="go" type="button" data-t="paste">Paste</button></div>
+      <div class="msg" id="msg" role="status"></div>
+      <p class="open" data-t="open">Not on X? Everything is also <a href="https://github.com/flowith-ai/viral-shorts-kit">open on GitHub</a>.</p>
+    </form>
   </section>
 
   <section class="grid" id="grid"></section>
@@ -83,19 +98,23 @@ footer a{text-decoration:underline;text-underline-offset:3px}
     <a href="https://github.com/flowith-ai/viral-shorts-kit">github.com/flowith-ai/viral-shorts-kit</a> · made with <a href="https://flowith.io/?utm_source=github&utm_medium=pages&utm_campaign=viral-shorts-kit">Flowith</a>
   </footer>
 </div>
-<div class="toast" id="toast" data-t="toast">Copied. Paste it into your terminal.</div>
+<div class="toast" id="toast" data-t="toast">Copied</div>
 <script src="formats.js"></script>
 <script>
 const ZH = {
-  h1: '不用转发，不用关注。<br><span>文件直接拿走。</span>',
-  sub: '在 Shorts 上拿到<b>百万播放</b>的不露脸格式，全部开源。每种都有 Agent skill、全部提示词和出片代码。下面每条样片，都是 Codex 在 Flowith 画布上照一份任务书做出来的。',
-  copy: '复制', gh: '去 GitHub 拿全部文件 ↗', note: '支持 Claude Code、Codex 和其他能读 skill 的 Agent。', toast: '已复制，粘贴到终端运行。',
+  h1: '复制帖子链接，<br><span>打开整套文件。</span>',
+  sub: '每条帖子对应一种短视频格式：Agent skill、全部提示词、出片代码和成片，<b>免费</b>。',
+  step: '回到 X 信息流，在这条帖子上点', share: '分享', clink: '复制链接', paste: '粘贴', open: '没在用 X？文件在 <a href="https://github.com/flowith-ai/viral-shorts-kit">GitHub 上也全部公开</a>。', toast: '已复制',
   foot: '免费。代码用 MIT，样片和提示词用 CC BY 4.0。不用邮箱，不用注册。<br>每个数字都写了来源和日期。我们和这些频道没有关系。<br><a href="https://github.com/flowith-ai/viral-shorts-kit">github.com/flowith-ai/viral-shorts-kit</a> · 用 <a href="https://flowith.io/?utm_source=github&utm_medium=pages&utm_campaign=viral-shorts-kit">Flowith</a> 制作',
-  make: '在 Flowith 做一条', film: '下载成片', skill: '拿 skill', next: '<b>下一期</b>POV 穿越历史、一路拉远到太空，还有更多。', title: '爆款短视频格式工具包 · Flowith 免费放送',
+  make: '在 Flowith 做一条', film: '下载成片', skill: '拿 skill', next: '<b>下一期</b>5 个新格式正在做。', locked: '贴上这条帖子的链接就能打开', bad: '这不是帖子链接。在帖子上点分享，再点复制链接。', ok: '已打开：', all: '已打开全部格式。', cp: '复制', title: '爆款短视频格式工具包 · Flowith 免费放送',
 };
-const EN = { make: 'Make one on Flowith', film: 'Get the film', skill: 'Get the skill', next: '<b>Next drop</b>Watch the repo for POV history, zoom-outs to space and more.', title: document.title };
+const EN = { make: 'Make one on Flowith', film: 'Get the film', skill: 'Get the skill', next: '<b>Next drop</b>Five new formats are in the works.', locked: 'Opens with its post link', bad: 'That is not a post link. On the post, tap Share, then Copy link.', ok: 'Opened: ', all: 'All formats opened.', cp: 'Copy', title: document.title };
 document.querySelectorAll('[data-t]').forEach((e) => { EN[e.dataset.t] = e.innerHTML; });
-const g = document.getElementById('grid');
+const g = document.getElementById('grid'), $ = (id) => document.getElementById(id);
+// which formats this browser has opened: format ids, or '*' for all
+let opened = []; try { opened = JSON.parse(localStorage.getItem('vsk-open') || '[]'); } catch (e) {}
+const unlocked = (id) => opened.includes('*') || opened.includes(id);
+const ids = () => FORMATS.map((f) => f.loop.match(/media\/(.+?)\.mp4/)[1]);
 function show(lang) {
   const zh = lang === 'zh', t = zh ? ZH : EN;
   document.documentElement.lang = zh ? 'zh-CN' : 'en'; document.title = t.title;
@@ -104,12 +123,13 @@ function show(lang) {
   g.innerHTML = '';
   for (const base of FORMATS) {
     const f = zh ? { ...base, ...base.zh } : base;
-    const el = document.createElement('article'); el.className = 'f'; el.id = f.loop.match(/media\/(.+?)(-zh)?\.mp4/)[1];
+    const el = document.createElement('article'); el.className = 'f'; const id = f.loop.match(/media\/(.+?)(-zh)?\.mp4/)[1]; el.id = 'f-' + id; // not the bare name: the browser would jump past the paste box
     el.innerHTML = `<div class="v"><video src="${f.loop}" poster="${f.poster}" muted loop playsinline autoplay preload="metadata"></video></div>
     <div class="b"><div class="tag">${zh ? '免费放送' : 'Drop'} #${f.n} · ${f.kind}</div><div class="fn">${f.name}</div><div class="how">${f.how}</div>
     <div class="proof"><span class="pn" style="color:${f.accent}">${f.proof}</span><span class="pt">${f.proofText}</span></div>
-    <div class="acts">${f.make ? `<a class="btn pri" href="${f.make}">${t.make}</a>` : `<a class="btn pri" href="${f.film}">${t.film}</a>`}<a class="btn" href="${f.files}">${t.skill}</a></div>
-    ${f.make ? `<a class="dl" href="${f.film}">${t.film}</a>` : ''}</div>`;
+    ${unlocked(id) ? `<div class="acts">${f.make ? `<a class="btn pri" href="${f.make}">${t.make}</a>` : ''}<a class="btn" href="${f.files}">${t.skill}</a></div>
+    <button class="cmd" data-copy="npx skills add flowith-ai/viral-shorts-kit --skill ${f.skill || id}"><span>npx skills add flowith-ai/viral-shorts-kit --skill ${f.skill || id}</span><em>${t.cp}</em></button>
+    <a class="dl" href="${f.film}">${t.film}</a>` : `<button class="btn lock" type="button" data-lock="${id}">${t.locked}</button>`}</div>`;
     if (f.pos) el.querySelector('video').style.objectPosition = f.pos;
     el.querySelector('video').muted = true; // innerHTML does not set the property, and autoplay needs it
     g.appendChild(el);
@@ -118,17 +138,34 @@ function show(lang) {
 }
 // a post links straight to its format: ?utm_source=x#map-facts
 const from = new URLSearchParams(location.search).get('utm_source');
-function land() {
-  if (from) document.querySelectorAll('a[href*="flowith.io"]').forEach((a) => { const u = new URL(a.href); u.searchParams.set('utm_source', from); u.searchParams.set('utm_medium', 'social'); a.href = u; });
-  const el = location.hash && document.getElementById(location.hash.slice(1)); if (el) { el.scrollIntoView({ block: 'center' }); el.classList.add('hit'); }
+function land(go) {
+  document.querySelectorAll('.f a[href*="flowith.io"]').forEach((a) => { const u = new URL(a.href); if (from) { u.searchParams.set('utm_source', from); u.searchParams.set('utm_medium', 'social'); } u.searchParams.set('utm_term', 'post-link'); a.href = u; });
+  const id = location.hash.slice(1), el = id && document.getElementById('f-' + id); if (!el) return;
+  g.prepend(el); if (unlocked(id)) { el.classList.add('hit'); if (go) el.scrollIntoView({ block: 'center', behavior: 'smooth' }); }
 }
 let lang = new URLSearchParams(location.search).get('lang') || ((navigator.language || '').startsWith('zh') ? 'zh' : 'en');
 show(lang); land();
 document.getElementById('lang').onclick = () => { lang = lang === 'zh' ? 'en' : 'zh'; const q = new URLSearchParams(location.search); q.set('lang', lang); history.replaceState(null, '', '?' + q); show(lang); land(); };
-document.getElementById('copy').onclick = async () => {
-  try { await navigator.clipboard.writeText('npx skills add flowith-ai/viral-shorts-kit'); } catch (e) {}
-  const t = document.getElementById('toast'); t.classList.add('on'); setTimeout(() => t.classList.remove('on'), 1800);
-};
+const say = (text, cls) => { $('msg').textContent = text; $('msg').className = 'msg ' + (cls || ''); $('box').className = 'paste ' + (cls || ''); };
+const postId = (v) => (v.trim().match(/^(?:https?:\/\/)?(?:www\.|mobile\.|m\.)?(?:x|twitter)\.com\/(?:i\/(?:web\/)?|[A-Za-z0-9_]{1,15}\/)status\/(\d{5,25})(?:[/?#]|$)/i) || [])[1];
+// The post decides which format opens (posts: [...] in formats.js); else the one this page was linked to; else all of them.
+function check(loud) {
+  const v = $('link').value, id = postId(v), t = lang === 'zh' ? ZH : EN;
+  if (!id) { if (loud && v.trim()) say(t.bad, 'bad'); else say(''); return; }
+  const hit = FORMATS.findIndex((f) => (f.posts || []).includes(id)), hash = location.hash.slice(1), key = hit >= 0 ? ids()[hit] : ids().includes(hash) ? hash : '*';
+  if (!unlocked(key)) opened.push(key); try { localStorage.setItem('vsk-open', JSON.stringify(opened)); } catch (e) {}
+  if (key !== '*') history.replaceState(null, '', location.pathname + location.search + '#' + key);
+  show(lang); land(true);
+  const f = FORMATS[ids().indexOf(key)]; say(f ? t.ok + (lang === 'zh' ? f.zh.name : f.name) : t.all, 'ok');
+}
+$('link').addEventListener('input', () => check(false)); $('link').addEventListener('change', () => check(true));
+$('gate').addEventListener('submit', (e) => { e.preventDefault(); check(true); });
+$('go').onclick = async () => { try { $('link').value = await navigator.clipboard.readText(); } catch (e) { $('link').focus(); } check(true); };
+document.addEventListener('click', async (e) => {
+  const c = e.target.closest('[data-copy]'), l = e.target.closest('[data-lock]');
+  if (l) { history.replaceState(null, '', location.pathname + location.search + '#' + l.dataset.lock); $('gate').scrollIntoView({ block: 'center', behavior: 'smooth' }); $('link').focus({ preventScroll: true }); }
+  if (c) { try { await navigator.clipboard.writeText(c.dataset.copy); } catch (x) {} $('toast').classList.add('on'); setTimeout(() => $('toast').classList.remove('on'), 1600); }
+});
 </script>
 </body>
 </html>
